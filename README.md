@@ -66,6 +66,6 @@ Tests: `data/celestial_tests.csv`. Code: `code/celestial.py` (needs numpy, panda
 
 The files in `data/` are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (`LICENSE`), except the values derived from OpenStreetMap, which are under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/): `turn_satellite`, `turn` where `turn_source` is `satellite`, and `lon` and `lat`. The inventory grid, `N_km` and `E_km`, is under CC BY 4.0.
 
-The licence covers the compilation, not the drawings, photographs or text of the inventory. No licence is set for the code.
+The licence covers the compilation, not the drawings, photographs or text of the inventory. The code (`code/` and the viewer, `index.html`) is under the MIT licence (`code/LICENSE`).
 
 Please cite: Gabriele Pizzi, *Bagan monuments: plan type, entrance, orientation*, 2026, https://github.com/gbrlpzz/bagan-monuments
