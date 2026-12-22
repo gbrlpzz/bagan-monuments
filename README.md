@@ -37,7 +37,7 @@ All 2,834 monuments are in the table. 2,817 have coordinates and 1,703 a measure
 
 ## Results
 
-1. Orientation follows the neighbourhood. Two buildings less than 30 m apart differ by 2.0° (median); at more than 1 km they differ as much as random pairs (8.5°). The 500 m square explains 54% of the variation (11% expected by chance), plan type 2%, century 1%.
+1. Orientation follows the neighbourhood. Two buildings less than 30 m apart differ by 2.0° (median); at more than 1 km they differ as much as random pairs (8.5°). The 500 m square explains 53% of the variation (11% expected by chance), plan type 2%, century 1%.
 2. Clusters share an axis. In 34 clusters (440 buildings, at least 8 each, linked at 60 m), buildings deviate 2.0° from the axis of their cluster, 5.3° when shuffled (p < 0.001). The cluster axes do not match sun or moon events: 9 of 34 lie within 1.5° of one, 11 expected by chance. `data/clusters.csv`, `code/clusters.py`
 3. North entrances increase: 5 of 56 temples in the 12th century, 128 of 451 in the 13th (p = 0.01 with location held constant). Found while exploring, not a planned test.
 4. The mean axis lies 5.0° north of east (95% range 3.7 to 6.4).
