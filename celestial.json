@@ -2,14 +2,14 @@
  "clusters": [
   {
    "label": "Group 1",
-   "n": 1526,
+   "n": 1539,
    "mean_turn": -5.1,
    "ci": [
-    -6.4,
-    -3.9
+    -6.3,
+    -3.7
    ],
    "sd": 8.0,
-   "share": 0.89,
+   "share": 0.88,
    "declination": 4.8,
    "sunrise_dates": [
     "2 April",
@@ -22,17 +22,17 @@
   {
    "label": "Group 2",
    "n": 39,
-   "mean_turn": -3.4,
+   "mean_turn": -3.3,
    "ci": [
-    -7.0,
-    -0.3
+    -6.4,
+    -0.1
    ],
-   "sd": 15.4,
-   "share": 0.11,
-   "declination": 3.2,
+   "sd": 15.3,
+   "share": 0.12,
+   "declination": 3.1,
    "sunrise_dates": [
     "29 March",
-    "15 September"
+    "16 September"
    ],
    "events_within": [
     "Zeta Piscium (Revati), rising"
@@ -148,12 +148,12 @@
   {
    "turn_from": -19,
    "turn_to": -18,
-   "n": 17
+   "n": 18
   },
   {
    "turn_from": -18,
    "turn_to": -17,
-   "n": 24
+   "n": 26
   },
   {
    "turn_from": -17,
@@ -183,12 +183,12 @@
   {
    "turn_from": -12,
    "turn_to": -11,
-   "n": 53
+   "n": 54
   },
   {
    "turn_from": -11,
    "turn_to": -10,
-   "n": 80
+   "n": 81
   },
   {
    "turn_from": -10,
@@ -198,12 +198,12 @@
   {
    "turn_from": -9,
    "turn_to": -8,
-   "n": 75
+   "n": 76
   },
   {
    "turn_from": -8,
    "turn_to": -7,
-   "n": 83
+   "n": 85
   },
   {
    "turn_from": -7,
@@ -223,7 +223,7 @@
   {
    "turn_from": -4,
    "turn_to": -3,
-   "n": 71
+   "n": 72
   },
   {
    "turn_from": -3,
@@ -233,7 +233,7 @@
   {
    "turn_from": -2,
    "turn_to": -1,
-   "n": 97
+   "n": 98
   },
   {
    "turn_from": -1,
@@ -248,7 +248,7 @@
   {
    "turn_from": 1,
    "turn_to": 2,
-   "n": 39
+   "n": 40
   },
   {
    "turn_from": 2,
@@ -298,7 +298,7 @@
   {
    "turn_from": 11,
    "turn_to": 12,
-   "n": 6
+   "n": 7
   },
   {
    "turn_from": 12,
@@ -318,7 +318,7 @@
   {
    "turn_from": 15,
    "turn_to": 16,
-   "n": 4
+   "n": 5
   },
   {
    "turn_from": 16,
@@ -562,7 +562,7 @@
   },
   {
    "label": "Lambda Aquarii (Shatabhisha), rising",
-   "azimuth_turn": 12.8,
+   "azimuth_turn": 12.7,
    "kind": "star",
    "note": "moves 1.3 deg over 1050-1300"
   },
@@ -643,49 +643,49 @@
   {
    "hypothesis": "Any event attracts east-entrance temples beyond a smooth local layout",
    "statistic": "largest excess: Delta Sagittarii (Purva Ashadha), rising, 1 observed, 0.2 expected",
-   "p": 0.976,
+   "p": 0.96,
    "reading": "not supported"
   },
   {
    "hypothesis": "Any event attracts east-entrance temples beyond cardinal east plus local layout",
-   "statistic": "largest excess: Aldebaran (Rohini), rising, 35 observed, 11.8 expected",
-   "p": 0.03,
+   "statistic": "largest excess: Aldebaran (Rohini), rising, 36 observed, 12.1 expected",
+   "p": 0.024,
    "reading": "excess present, but it follows from the general turn to the north"
   },
   {
    "hypothesis": "New Year sunrise attracts east-entrance temples (smooth layout null)",
-   "statistic": "59 observed, 50.2 expected within 1.5°",
-   "p": 0.995,
+   "statistic": "59 observed, 50.7 expected within 1.5°",
+   "p": 0.998,
    "reading": "not supported"
   },
   {
    "hypothesis": "Any event attracts temples, north or west entrance beyond a smooth local layout",
-   "statistic": "largest excess: Algenib (Uttara Bhadrapada), rising, 38 observed, 27.2 expected",
-   "p": 0.834,
+   "statistic": "largest excess: Algenib (Uttara Bhadrapada), rising, 38 observed, 27.9 expected",
+   "p": 0.899,
    "reading": "not supported"
   },
   {
    "hypothesis": "Any event attracts monasteries beyond a smooth local layout",
    "statistic": "largest excess: Vega, rising, 2 observed, 0.1 expected",
-   "p": 0.142,
+   "p": 0.141,
    "reading": "not supported"
   },
   {
    "hypothesis": "Any event attracts stupas beyond a smooth local layout",
-   "statistic": "largest excess: Algenib (Uttara Bhadrapada), rising, 57 observed, 40.9 expected",
-   "p": 0.795,
+   "statistic": "largest excess: Algenib (Uttara Bhadrapada), rising, 57 observed, 41.1 expected",
+   "p": 0.798,
    "reading": "not supported"
   },
   {
    "hypothesis": "Turn follows the drift of New Year sunrise by century, all dated buildings",
-   "statistic": "+0.6° per century within squares (-0.8 to +1.7), New Year -0.7°",
-   "p": 0.064,
+   "statistic": "+0.4° per century within squares (-0.8 to +1.6), New Year -0.7°",
+   "p": 0.093,
    "reading": "cannot be separated from New Year or from no drift"
   },
   {
    "hypothesis": "Turn follows the drift of New Year sunrise by century, east-entrance temples",
-   "statistic": "+0.0° per century within squares (-3.6 to +3.0), New Year -0.7°",
-   "p": 0.658,
+   "statistic": "+0.0° per century within squares (-3.5 to +2.9), New Year -0.7°",
+   "p": 0.674,
    "reading": "cannot be separated from New Year or from no drift"
   },
   {
@@ -696,12 +696,12 @@
   }
  ],
  "text": [
-  "1689 axes were converted to declination with the terrain horizon (Copernicus 30 m) and refraction. The median horizon altitude is 0.5°.",
-  "East-entrance temples (n = 359) turn on average 5.3° north of east, 95% range 6.9° north of east to 3.6° north of east.",
+  "1703 axes were converted to declination with the terrain horizon (Copernicus 30 m) and refraction. The median horizon altitude is 0.5°.",
+  "East-entrance temples (n = 364) turn on average 5.3° north of east, 95% range 6.9° north of east to 3.6° north of east.",
   "Events inside that range: sunrise at Burmese New Year. 41 events were tested; a random direction between 35° north and 20° south lies within 1.5° of 1.7 of them on average, and 88% of directions match at least one.",
   "A mixture model separates the buildings into 2 overlapping groups; the means of the 500 m squares support 1.",
-  "No event shows a concentration of east-entrance temples beyond the local layout (largest-excess p = 0.98).",
-  "New Year sunrise lay 4.6° north of east in 1050 and 6.3° north of east in 1300. It moves 0.7° to the north per century; dated buildings change by +0.6° per century within neighbourhoods (positive = towards the south), 95% range -0.8 to +1.7.",
+  "No event shows a concentration of east-entrance temples beyond the local layout (largest-excess p = 0.96).",
+  "New Year sunrise lay 4.6° north of east in 1050 and 6.3° north of east in 1300. It moves 0.7° to the north per century; dated buildings change by +0.4° per century within neighbourhoods (positive = towards the south), 95% range -0.8 to +1.6.",
   "Solstice and zenith-day sunrises and the lunar standstills lie more than 15° from east and are not the direction of most buildings.",
   "Full-moon festivals were not tested: their date moves over 29 days, so no single rising point exists. Compass bearings were not tested."
  ],
@@ -820,7 +820,7 @@
    {
     "turn_from": -18,
     "turn_to": -17,
-    "n": 2
+    "n": 3
    },
    {
     "turn_from": -17,
@@ -850,7 +850,7 @@
    {
     "turn_from": -12,
     "turn_to": -11,
-    "n": 11
+    "n": 12
    },
    {
     "turn_from": -11,
@@ -865,12 +865,12 @@
    {
     "turn_from": -9,
     "turn_to": -8,
-    "n": 20
+    "n": 21
    },
    {
     "turn_from": -8,
     "turn_to": -7,
-    "n": 16
+    "n": 17
    },
    {
     "turn_from": -7,
@@ -965,7 +965,7 @@
    {
     "turn_from": 11,
     "turn_to": 12,
-    "n": 0
+    "n": 1
    },
    {
     "turn_from": 12,
@@ -1308,51 +1308,51 @@
   ],
   "tests": [
    {
-    "hypothesis": "Any event at either end attracts east-entrance temples (n = 359), null: smooth local layout",
-    "statistic": "largest excess: Orion's belt (Epsilon), setting, rear, 63 observed, 47.4 expected",
-    "p": 0.871,
+    "hypothesis": "Any event at either end attracts east-entrance temples (n = 364), null: smooth local layout",
+    "statistic": "largest excess: Orion's belt (Epsilon), setting, rear, 63 observed, 47.8 expected",
+    "p": 0.901,
     "reading": "not supported"
    },
    {
     "hypothesis": "East-entrance temples, front only, null: smooth local layout",
-    "statistic": "largest excess: Delta Sagittarii (Purva Ashadha), rising, 1 observed, 0.2 expected",
-    "p": 0.987,
+    "statistic": "largest excess: Aldebaran (Rohini), rising, 36 observed, 27.4 expected",
+    "p": 0.995,
     "reading": "not supported"
    },
    {
     "hypothesis": "East-entrance temples, rear only, null: smooth local layout",
-    "statistic": "largest excess: Orion's belt (Epsilon), setting, 63 observed, 47.4 expected",
-    "p": 0.871,
+    "statistic": "largest excess: Orion's belt (Epsilon), setting, 63 observed, 47.8 expected",
+    "p": 0.901,
     "reading": "not supported"
    },
    {
-    "hypothesis": "Any event at either end attracts east-entrance temples (n = 359), null: cardinal east plus local layout",
-    "statistic": "largest excess: Aldebaran (Rohini), rising, front, 35 observed, 11.9 expected",
-    "p": 0.029,
+    "hypothesis": "Any event at either end attracts east-entrance temples (n = 364), null: cardinal east plus local layout",
+    "statistic": "largest excess: Aldebaran (Rohini), rising, front, 36 observed, 12.1 expected",
+    "p": 0.031,
     "reading": "excess present, may follow from the general turn"
    },
    {
-    "hypothesis": "Any event at either end attracts west-entrance temples (n = 100), null: smooth local layout",
-    "statistic": "largest excess: Alpha Librae (Visakha), setting, front, 18 observed, 8.3 expected",
-    "p": 0.404,
+    "hypothesis": "Any event at either end attracts west-entrance temples (n = 102), null: smooth local layout",
+    "statistic": "largest excess: Alpha Librae (Visakha), setting, front, 18 observed, 8.4 expected",
+    "p": 0.393,
     "reading": "not supported"
    },
    {
     "hypothesis": "West-entrance temples, front only, null: smooth local layout",
-    "statistic": "largest excess: Alpha Librae (Visakha), setting, 18 observed, 8.3 expected",
-    "p": 0.404,
+    "statistic": "largest excess: Alpha Librae (Visakha), setting, 18 observed, 8.4 expected",
+    "p": 0.393,
     "reading": "not supported"
    },
    {
     "hypothesis": "West-entrance temples, rear only, null: smooth local layout",
-    "statistic": "largest excess: Algenib (Uttara Bhadrapada), rising, 18 observed, 9.4 expected",
-    "p": 0.617,
+    "statistic": "largest excess: Algenib (Uttara Bhadrapada), rising, 18 observed, 9.5 expected",
+    "p": 0.61,
     "reading": "not supported"
    },
    {
-    "hypothesis": "Any event at either end attracts west-entrance temples (n = 100), null: cardinal east plus local layout",
-    "statistic": "largest excess: Alpha Librae (Visakha), setting, front, 18 observed, 5.5 expected",
-    "p": 0.069,
+    "hypothesis": "Any event at either end attracts west-entrance temples (n = 102), null: cardinal east plus local layout",
+    "statistic": "largest excess: Alpha Librae (Visakha), setting, front, 18 observed, 5.7 expected",
+    "p": 0.085,
     "reading": "not supported"
    }
   ],
@@ -1360,8 +1360,8 @@
    "For a viewer in front of an east entrance the axis continues to the western horizon, on average 5.3° south of west (95% range 6.9° south of west to 3.6° south of west), declination -4.7°. The sun sets there on 9 March and 5 October.",
    "The median western horizon altitude is 1.0°. Setting events inside the range: none.",
    "If the roof hides the horizon, the sun is on the axis above the building at a higher altitude and on other dates: 10°, 18 March and 27 September; 20°, 27 March and 17 September; 30°, 6 April and 8 September. Building heights are not in the data, so this was not tested.",
-   "West-entrance temples (n = 100) face 4.5° south of west (95% range 7.2° south of west to 1.7° south of west); the rear axis points 4.5° north of east.",
-   "No rising or setting event at either end shows a concentration of east-entrance temples beyond the local layout (p = 0.87, corrected over 82 events).",
+   "West-entrance temples (n = 102) face 4.4° south of west (95% range 7.3° south of west to 1.6° south of west); the rear axis points 4.4° north of east.",
+   "No rising or setting event at either end shows a concentration of east-entrance temples beyond the local layout (p = 0.90, corrected over 82 events).",
    "The east and west ends belong to one axis and are not independent evidence.",
    "North-entrance temples (n = 148), front, northern horizon: declination 61° to 69°. The sun and moon never reach it. Listed bright stars in the range: Dubhe, Merak.",
    "North-entrance temples (n = 148), rear, southern horizon: declination -69° to -61°. The sun and moon never reach it. Listed bright stars in the range: Achernar.",
