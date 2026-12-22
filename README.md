@@ -61,4 +61,11 @@ Tests: `data/celestial_tests.csv`. Code: `code/celestial.py` (needs numpy, panda
 - Source of the compiled facts: Pichard's inventory, https://unesdoc.unesco.org/ark:/48223/pf0000381685. Its drawings, photographs and text are © UNESCO / EFEO and are not included. The type diagrams in the viewer are original.
 - `turn_satellite`, and the fit behind `lon` and `lat`, use OpenStreetMap outlines, © OpenStreetMap contributors, ODbL.
 - Terrain: Copernicus GLO-30. Font: Inter, SIL Open Font License.
-- A licence for the compiled table has not been set yet. Please cite: Gabriele Pizzi, *Bagan monuments: plan type, entrance, orientation*, 2026.
+
+## Licence
+
+The files in `data/` are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (`LICENSE`), except the values derived from OpenStreetMap, which are under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/): `turn_satellite`, `turn` where `turn_source` is `satellite`, and `lon` and `lat`. The inventory grid, `N_km` and `E_km`, is under CC BY 4.0.
+
+The licence covers the compilation, not the drawings, photographs or text of the inventory. No licence is set for the code.
+
+Please cite: Gabriele Pizzi, *Bagan monuments: plan type, entrance, orientation*, 2026, https://github.com/gbrlpzz/bagan-monuments
