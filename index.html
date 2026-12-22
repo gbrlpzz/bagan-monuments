@@ -254,13 +254,13 @@ function go(){for(const b of B){b.x0=b.px;b.y0=b.py;b.s0=b.ps;b.q0=b.pq;b.v0=b.p
 function tick(now=performance.now()){let run=false;for(const b of B){let u=RM?1:Math.min(1,Math.max(0,(now-t0-b.d*340)/820));if(u<1)run=true;u=u<.5?4*u*u*u:1-Math.pow(2-2*u,3)/2;b.px=b.x0+(b.X-b.x0)*u;b.py=b.y0+(b.Y-b.y0)*u;b.ps=b.s0+(b.S-b.s0)*u;b.pq=b.q0+(b.q-b.q0)*u;b.pv=b.v0+(b.v-b.v0)*u}
   TR=run;draw(!run);if(run)raf=requestAnimationFrame(tick)}
 /* drawn size in px: plan if traced and large enough, else symbol */
-const PMIN=6.5,sym=b=>b.ps*(L?Math.min(2,z):Math.pow(z,.35)),big=b=>{const p=PL[b.n];if(!p)return 0;const v=dim(p)*b.pq*z;return v>=PMIN&&(L||v>sym(b)*1.7)?v:0};
+const PMIN=6.5,PM0=8,mg=()=>L?1:Math.max(1,PM0/Math.pow(z,.8)),sym=b=>b.ps*(L?Math.min(2,z):Math.pow(z,.35)),big=b=>{const p=PL[b.n];if(!p)return 0;const v=dim(p)*b.pq*z*mg();return L?(v>=PMIN?v:0):v};
 function mark(b,x,y,v,fast,f,ring,over){
   const full=f>.5,ga=g.globalAlpha,ink=(q,rule)=>{if(f<1&&!over)q?g.stroke(q):g.stroke();if(f>0){g.globalAlpha=ga*f;q?g.fill(q,rule):g.fill();g.globalAlpha=ga}};
-  if(v&&fast&&v<260){const c=sprite(b,full);if(c){const w=c.w*b.pq*z/c.s;g.drawImage(c.c,x-w/2,y-w/2,w,w);return}}
+  if(v&&fast&&v<260){const c=sprite(b,full);if(c){const w=c.w*b.pq*z*mg()/c.s;g.drawImage(c.c,x-w/2,y-w/2,w,w);return}}
   g.save();g.translate(x,y);if(b.a)g.rotate(b.a*Math.PI/180);
   g.fillStyle=g.strokeStyle=col.ink;
-  if(v){const p=PL[b.n],k=b.pq*z;
+  if(v){const p=PL[b.n],k=b.pq*z*mg();
     if(fast&&v<260){const w=p[1]*k*.92,h=p[2]*k*.92;g.lineWidth=.6;if(p[4]=='l'||!full)g.strokeRect(-w/2,-h/2,w,h);else g.fillRect(-w/2,-h/2,w,h)}
     else plan(p,k,v,f,ink)}
   else{const s=sym(b);g.lineWidth=.55+f*Math.max(.25,s*.3-.55);g.beginPath();
@@ -277,8 +277,8 @@ function shape(b,s){const t=b.t;if(t==10){g.moveTo(s*.76,0);g.arc(0,0,s*.76,0,7)
   g.rect(-s*.76,-s*.76,s*1.52,s*1.52)}
 function tick1(b,s){const a=ANG[b.e]*Math.PI/180;g.moveTo(s*.8*Math.cos(a),s*.8*Math.sin(a));g.lineTo(s*1.5*Math.cos(a),s*1.5*Math.sin(a))}
 /* plan bitmaps for moving frames only; still frames are drawn from the vectors */
-let SPX=0,SPT=0;function sprite(b,full,force){const need=b.pq*z,o=b.sp;if(o&&o.f==full&&o.s>=need*.62&&o.s<=need*4)return o;
-  if(!force&&performance.now()>SPT)return o&&o.f==full?o:null;const p=PL[b.n],s=Math.max(need,b.q*z),w=Math.hypot(p[1],p[2])*s+3;if(w>400)return o&&o.f==full?o:null;
+let SPX=0,SPT=0;function sprite(b,full,force){const need=b.pq*z*mg(),o=b.sp;if(o&&o.f==full&&o.s>=need*.62&&o.s<=need*4)return o;
+  if(!force&&performance.now()>SPT)return o&&o.f==full?o:null;const p=PL[b.n],s=Math.max(need,b.q*z*mg()),w=Math.hypot(p[1],p[2])*s+3;if(w>400)return o&&o.f==full?o:null;
   const n=Math.ceil(w*DP),c=document.createElement('canvas');c.width=c.height=n;if(o)SPX-=o.c.width**2;SPX+=n*n;if(SPX>3e7){for(const q of B)if(q!=b)q.sp=null;SPX=n*n}
   const g0=g;g=c.getContext('2d');g.scale(DP,DP);g.translate(n/DP/2,n/DP/2);if(b.a)g.rotate(b.a*Math.PI/180);g.fillStyle=g.strokeStyle=col.ink;const f=full?1:0;plan(p,s,dim(p)*s,f,(q,rule)=>full?g.fill(q,rule):g.stroke(q));g=g0;return b.sp={c,s,w:n/DP,f:full}}
 let idl=0;const ric=window.requestIdleCallback||(f=>setTimeout(()=>f({timeRemaining:()=>6}),60));
@@ -292,7 +292,7 @@ function base(done,mv){const d=DP;g=g1;g.setTransform(d,0,0,d,0,0);g.clearRect(0
   const at7=[];for(const[x,y,s,k,w]of labs){const X=(x-ox)*z,Y=(y-oy)*z;
     if(k==7){g.fillStyle=col.mute;g.globalAlpha=.7;g.fillRect(X-4,Y,9,.6);g.fillRect(X,Y-4,.6,9);g.globalAlpha=1;if(s&&W>=700)at7.push(s[0]=='N'?[s,0,Y+5]:[s,X-12,11])}
     if(k==5){g.fillStyle=col.soft;g.fillRect(0,Y,W,1)}
-    if(k==2){const m=PPM*z,u=[1000,500,200,100,50,20,10,5,2,1].find(u=>u*m<=170)||1,l=u*m;g.fillStyle=col.ink;g.fillRect(0,H-8,l,1);g.fillRect(0,H-11,1,7);g.fillRect(l,H-11,1,7);g.fillText(u>=1000?'1 km':u+' m',0,H-16);if(y&&z==1&&W>=700){g.fillStyle=col.mute;g.fillText(nf(y)+' without coordinates, not shown',l+14,H-5)}}}
+    if(k==2){const m=PPM*z,u=[1000,500,200,100,50,20,10,5,2,1].find(u=>u*m<=170)||1,l=u*m;g.fillStyle=col.ink;g.fillRect(0,H-8,l,1);g.fillRect(0,H-11,1,7);g.fillRect(l,H-11,1,7);{const t=u>=1000?'1 km':u+' m';g.fillText(t,0,H-16);if(!L&&mg()>1.05){g.fillStyle=col.mute;g.fillText('Plans enlarged ×'+(mg()<2?mg().toFixed(1):Math.round(mg())),g.measureText(t).width+12,H-16);g.fillStyle=col.ink}}if(y&&z==1&&W>=700){g.fillStyle=col.mute;g.fillText(nf(y)+' without coordinates, not shown',l+14,H-5)}}}
   g.fillStyle=col.mute;g.font='400 13px Inter,Arial';for(const a of at7)if(a[0][0]=='E'||a[2]>24&&a[2]<H-34)g.fillText(...a);
   const v=[],vis=[],bat=[[],[]];SPT=performance.now()+4;for(const b of B){const q=seen(b);if(!q)continue;const[,x,y,s]=q;vis.push(q);if((LBL||z>1.8)&&(s>=30||(!L&&z>9)||(L&&b.pq==0&&!ONE)))v.push(q)}
   for(const q of vis){const[b,x,y,s]=q,f=f0(b);if(!s&&b.pv>.98&&(!f||b.t!=10&&!(b.t>6&&b.t<11)&&mv)){bat[f].push(q);continue}g.globalAlpha=b.pv;mark(b,x,y,s,mv,f)}
@@ -302,7 +302,7 @@ function base(done,mv){const d=DP;g=g1;g.setTransform(d,0,0,d,0,0);g.clearRect(0
   g.globalAlpha=1;
   if(L){
     g.font='400 14px Inter,Arial';for(const[x,y,s,k,w]of labs)if(k==6&&(z==1||(y-oy)*z>-40)){const X=(x-ox)*z,Y=(y-oy)*z;if(z>1&&X<-W/4)continue;g.fillStyle=col.ink;g.fillText(s,X,Y);g.fillStyle=col.mute;g.fillText(nf(w),W<700?X+g.measureText(s).width+10:X,W<700?Y:Y+18)}}
-  g.font='400 13px Inter,Arial';if(done&&v.length<420&&(vis.length<220||v.every(q=>q[3])||!L)){const oc=[];g.fillStyle=col.ink;for(const[b,x,y,s]of v){let t=b.m||String(b.n),w=g.measureText(t).width;if(L&&w>s*1.1+12){t=String(b.n);w=g.measureText(t).width}const p=PL[b.n],a=Math.abs(b.a||0)*Math.PI/180,hh=s?(p[2]*Math.cos(a)+p[1]*Math.sin(a))*b.pq*z/2:sym(b),l=x-w/2-3,r=x+w/2+3,q=y+hh+13;if(oc.some(o=>l<o[1]&&r>o[0]&&Math.abs(q-o[2])<14))continue;oc.push([l,r,q]);g.fillText(t,l+3,q)}}
+  g.font='400 13px Inter,Arial';if(done&&v.length<420&&(vis.length<220||v.every(q=>q[3])||!L)){const oc=[];g.fillStyle=col.ink;for(const[b,x,y,s]of v){let t=b.m||String(b.n),w=g.measureText(t).width;if(L&&w>s*1.1+12){t=String(b.n);w=g.measureText(t).width}const p=PL[b.n],a=Math.abs(b.a||0)*Math.PI/180,hh=s?(p[2]*Math.cos(a)+p[1]*Math.sin(a))*b.pq*z*mg()/2:sym(b),l=x-w/2-3,r=x+w/2+3,q=y+hh+13;if(oc.some(o=>l<o[1]&&r>o[0]&&Math.abs(q-o[2])<14))continue;oc.push([l,r,q]);g.fillText(t,l+3,q)}}
 }
 /* moving layer: buildings on the selected position, record and pointer marks, names */
 function over(){const d=DP;g=g2;g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,W,H);SPT=0;
@@ -441,7 +441,7 @@ async function plans(){
     if(r.body?.getReader){const rd=r.body.getReader(),dc=new TextDecoder;for(;;){const{done,value}=await rd.read();if(done)break;n+=value.length;const c=dc.decode(value,{stream:true});all+=c;txt+=c;const q=txt.split('\n');txt=q.pop();if(ok)q.forEach(line);
       const now=performance.now();if(now-t>350){t=now;ld.textContent=`Loading plans, ${(n/1e6).toFixed(1)} MB received, ${nf(Object.keys(PL).length)} read`;if(!L&&!sel)draw(1);plates()}}if(ok)line(txt)}
     else{all=await r.text();ok=false}
-    if(!ok)JSON.parse(all).forEach(add);PD=true;ld.textContent='';const k=B.filter(b=>PL[b.n]).length;$('nps').textContent=`${nf(k)} plans traced. Symbol: no plan, or too small to draw`;
+    if(!ok)JSON.parse(all).forEach(add);PD=true;ld.textContent='';const k=B.filter(b=>PL[b.n]).length;$('nps').textContent=`${nf(k)} plans traced. Symbol: no traced plan`;
     plates();dlb();if(L)go();else draw(1);if(sel)open(sel)
   }catch(e){PD=true;ld.textContent='Plans not loaded. Symbols shown.'}}
 async function start(st){
