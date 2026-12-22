@@ -58,7 +58,7 @@ Tests: `data/celestial_tests.csv`. Code: `code/celestial.py` (needs numpy, panda
 
 ## Rights
 
-- Source of the compiled facts: Pichard's inventory, https://unesdoc.unesco.org/ark:/48223/pf0000381685. Its drawings, photographs and text are © UNESCO / EFEO and are not included. The type diagrams in the viewer are original.
+- Source of the compiled facts: Pichard's inventory, https://unesdoc.unesco.org/ark:/48223/pf0000381685. Its drawings, photographs and text are © UNESCO / EFEO and are not included, except eleven plans traced for the viewer, shown with credit and not covered by the licences below. The type diagrams in the viewer are original.
 - `turn_satellite`, and the fit behind `lon` and `lat`, use OpenStreetMap outlines, © OpenStreetMap contributors, ODbL.
 - Terrain: Copernicus GLO-30. Font: Inter, SIL Open Font License.
 
