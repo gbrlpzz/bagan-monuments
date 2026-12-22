@@ -1,6 +1,6 @@
 # Bagan monuments: plan type, entrance, orientation
 
-Table of the 2,196 numbered monuments in Pierre Pichard's *Inventory of Monuments at Pagan* (8 vols., UNESCO / EFEO, 1992–2001), with a viewer.
+Table of the 2,196 numbered monuments in Pierre Pichard's *Inventory of Monuments at Pagan* (8 vols., UNESCO / EFEO, 1992–2001), with a viewer. The table can be used for any study of the site. A first use, a test of building orientation against celestial events, gave a null result.
 
 Viewer: https://gbrlpzz.github.io/bagan-monuments/
 
@@ -24,17 +24,21 @@ Working draft, December 2026. The results have not been peer reviewed.
 | `coord_flag` | `ok`, or `conflict` where two readings differ |
 | `turn` | Building axis, degrees clockwise from due east. Negative is north of east |
 | `turn_source` | `plan` (north arrow of the survey plan) or `satellite` (building outline) |
-| `arrow` | `figure`: printed degrees read by eye; `measured`: arrow angle read by program |
+| `arrow` | `figure`: printed degrees read by eye; `measured`: arrow angle read by program; `no figure`: vertical arrow without a printed angle, given as 0 in `turn_plan` and not used in `turn` |
 | `turn_plan`, `turn_satellite` | Both values where available |
 | `room_a_m`, `room_b_m` | Written size of the central room, shrine or core |
+| `plan_w_m`, `plan_h_m` | Extent of the plan along and across the page axis, metres |
+| `plan`, `plan_kind`, `plan_scale` | Reading of the plan: `checked`, `traced`, `partial` (part of the walls only); section or drawing from above; printed scale |
 
-2,182 monuments have coordinates and 1,689 a direction. The rest have no readable direction. 385 plans have a vertical arrow without a printed angle; it is unclear whether these were measured, so the arrow is not used.
+All 2,196 monuments are in the table. 2,182 have coordinates and 1,689 a measured direction. On 385 plans the arrow is vertical without a printed angle, and it is unclear whether these were measured. They are kept and marked `no figure`; for 50 of them `turn` comes from the satellite outline.
+
+`data/north_arrows.csv` lists every arrow read, by volume and page.
 
 ## Results
 
 1. Orientation follows the neighbourhood. Two buildings less than 30 m apart differ by 2.0° (median); at more than 1 km they differ as much as random pairs (8.5°). The 500 m square explains 54% of the variation (11% expected by chance), plan type 2%, century 1%.
 2. The mean axis lies 5.0° north of east (95% range 3.7 to 6.4).
-3. No celestial event attracts the axes of east-entrance temples (n = 359) beyond the local layout, at the front or the rear (41 events at each end, corrected p = 0.87).
+3. Null result: no celestial event attracts the axes of east-entrance temples (n = 359) beyond the local layout, at the front or the rear (41 events at each end, corrected p = 0.87).
 4. Sunrise at the Burmese New Year lies within the range of the mean. The number of temples facing it does not exceed the local expectation after correction.
 
 ![Difference in direction by distance](figures/neighbours.png)

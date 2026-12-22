@@ -81,25 +81,6 @@ header h1{grid-column:1/4}header p{grid-column:4/8;margin:0}header .e{grid-colum
 </section>
 
 <style>
-#sun{margin-top:26px}
-#sun .hd{grid-column:1/4}#sc2{grid-column:4/13;display:flex;flex-wrap:wrap;gap:0 18px;align-items:baseline}
-#sc2 button{min-height:32px;color:var(--mute)}#sc2 button:hover{color:var(--ink)}#sc2 button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
-#sc2 .st{display:inline-flex;align-items:baseline;gap:4px}#sc2 .st button{min-width:28px;text-align:center;color:var(--ink)}
-#hz svg{width:100%;overflow:visible;user-select:none;-webkit-user-select:none}#hz text{font-size:13px;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
-#hz .ev{cursor:pointer}#hz .ev:hover text,#hz .ev.on text{fill:var(--ink)}#hz .ev.on path{stroke-width:1.6}
-#hz .grab{cursor:ew-resize;touch-action:pan-y}
-#yr{touch-action:pan-y;cursor:ew-resize}
-#rd{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:16px;margin-top:8px;min-height:58px}
-#rd div{grid-column:span 3}
-@media(max-width:760px){#sun .hd,#sc2{grid-column:1/13}#sc2 button{min-height:44px}#rd div{grid-column:span 6;padding-bottom:8px}}
-</style>
-<section id="sun" class="r" aria-label="Sun and horizon">
-  <div class="g"><h2 class="hd">Sun and horizon</h2><div id="sc2"></div></div>
-  <div id="hz"></div>
-  <div id="rd"></div>
-</section>
-
-<style>
 #sheet{margin-top:26px}
 #cnt{grid-column:1/4;min-height:32px}
 #order{display:flex;flex-wrap:wrap;gap:0 18px;grid-column:4/11}
@@ -169,7 +150,7 @@ summary{cursor:pointer;min-height:32px;padding:6px 0;width:fit-content}@media(ma
 #cel .stl{columns:3;column-gap:32px;margin:6px 0 14px;font-size:13px}#cel .stl>div{break-inside:avoid;padding-bottom:2px}@media(max-width:900px){#cel .stl{columns:2}}@media(max-width:500px){#cel .stl{columns:1}}#cel th{padding-bottom:4px}#cel td{border-top:1px solid var(--soft);padding:4px 10px 4px 0;vertical-align:top;line-height:1.3}
 @media(max-width:760px){#cel table{font-size:13px}}
 </style>
-<section class="r g f" id="cels" hidden><h2>Orientation and celestial events</h2><p class="n">Building axes and event positions on the horizon. Tests compare counts with the local layout.</p><div class="v"><div class="tabs" id="celt" role="group" aria-label="End of the axis"><button>Front</button><button>Rear</button></div><div id="cel"></div></div></section>
+<section class="r g f" id="cels" hidden><h2>Orientation and celestial events</h2><p class="n" id="nul"></p><div class="v"><div id="cel"></div></div></section>
 
 <style>
 #dl{display:flex;flex-wrap:wrap;gap:0 26px}
@@ -180,7 +161,7 @@ summary{cursor:pointer;min-height:32px;padding:6px 0;width:fit-content}@media(ma
 <section class="r g f"><h2>Data set</h2><p class="n">One row per inventory entry. Saved files follow the current selection.</p>
   <div class="v"><div id="dl"></div><p id="dm" class="m" aria-live="polite"></p>
   <p style="margin:0;max-width:none"><a href="https://github.com/gbrlpzz/bagan-monuments">github.com/gbrlpzz/bagan-monuments</a></p>
-  <table class="fl"><thead><tr><th>File in the repository</th><th>Content</th></tr></thead><tbody><tr><td>bagan_monuments.csv</td><td class="m">One row per monument</td></tr><tr><td>celestial_tests.csv</td><td class="m">Tests of building axes against celestial events</td></tr></tbody></table>
+  <table class="fl"><thead><tr><th>File in the repository</th><th>Content</th></tr></thead><tbody><tr><td><a href="./data/bagan_monuments.csv" download>bagan_monuments.csv</a></td><td class="m">One row per monument</td></tr><tr><td><a href="./data/north_arrows.csv" download>north_arrows.csv</a></td><td class="m">Every north arrow read, by volume and page</td></tr><tr><td><a href="./data/celestial_tests.csv" download>celestial_tests.csv</a></td><td class="m">Tests of building axes against celestial events</td></tr></tbody></table>
   <p class="m" style="margin:14px 0 6px;max-width:none">Data: reuse with attribution, licence to be confirmed. Satellite orientations: ODbL. Survey drawings are not included.</p>
   <details><summary>Column dictionary</summary><table id="dct" class="fl" style="margin-top:4px"><thead><tr><th>Column</th><th>Definition</th></tr></thead><tbody></tbody></table></details></div></section>
 
@@ -197,7 +178,6 @@ footer{padding:7px 0 40px}footer h2{grid-column:1/4}footer p{grid-column:4/13;ma
   <h2>Dates</h2><p>Centuries are those of the inventory. Most are estimates by the surveyors, a minority rest on inscriptions.</p>
   <h2>Mean orientation by group</h2><p>Turn of the building axis from due east, in degrees. Range: 95% interval from resampling 500 m squares, so neighbouring buildings are not treated as independent. E ± 3°: share of measured buildings within 3° of due east. Groups with fewer than ten measured buildings show no range.</p>
   <h2>Orientation by 500 m square</h2><p id="msq"></p>
-  <h2>Sun and horizon</h2><p>Solar position after Meeus, low precision, obliquity of the selected year. Dates are proleptic Gregorian. Latitude 21.17° N, horizon altitude 0.5° east and 1° west, refraction included. Expected count: directions reassigned at random within 500 m squares, axes with known entrance and coordinates.</p>
   <h2>Orientation and celestial events</h2><div id="mce"></div>
   <h2>Data set</h2><p>Compiled by reading the plan descriptions, coordinates and north arrows of the inventory and by matching building outlines. Compiled values: reuse with attribution, licence to be confirmed before release. Orientations marked satellite derive from OpenStreetMap outlines and stay under the ODbL. The drawings of the inventory are © UNESCO and are not included.</p>
 </div></div></details>
@@ -277,7 +257,7 @@ function mark(b,x,y,v,fast,f,ring,over){
     if(b.e&&b.t!=10&&s>2.6){g.lineWidth=full?Math.max(.7,s*.15):.55;g.beginPath();tick1(b,s);g.stroke()}}
   if(ring){g.lineWidth=1;g.beginPath();g.arc(0,0,Math.max(9,v*.62,sym(b)*1.9),0,7);g.stroke()}
   g.restore()}
-function plan(p,k,v,f,ink){const q=p.d??=new Path2D(p[3]);g.scale(k,k);if(p[4]=='l'){g.lineWidth=(Math.min(.75,.35+v/120)+(SUN.on?f*.7:0))/k;g.stroke(q)}else{g.lineWidth=.55/k;ink(q,'evenodd')}g.scale(1/k,1/k)}
+function plan(p,k,v,f,ink){const q=p.d??=new Path2D(p[3]);g.scale(k,k);if(p[4]=='l'){g.lineWidth=Math.min(.75,.35+v/120)/k;g.stroke(q)}else{g.lineWidth=.55/k;ink(q,'evenodd')}g.scale(1/k,1/k)}
 /* adds the symbol to the current path; 'l': outline only */
 function shape(b,s){const t=b.t;if(t==10){g.moveTo(s*.76,0);g.arc(0,0,s*.76,0,7);return 'l'}if(t==11||t==12){g.moveTo(s*.4,0);g.arc(0,0,s*.4,0,7);return}
   if(t>6){g.rect(-s*.7,-s*.8,s*1.4,s*1.6);return 'l'}
@@ -292,9 +272,9 @@ let SPX=0,SPT=0;function sprite(b,full,force){const need=b.pq*z,o=b.sp;if(o&&o.f
   const g0=g;g=c.getContext('2d');g.scale(DP,DP);g.translate(n/DP/2,n/DP/2);if(b.a)g.rotate(b.a*Math.PI/180);g.fillStyle=g.strokeStyle=col.ink;const f=full?1:0;plan(p,s,dim(p)*s,f,(q,rule)=>full?g.fill(q,rule):g.stroke(q));g=g0;return b.sp={c,s,w:n/DP,f:full}}
 let idl=0;const ric=window.requestIdleCallback||(f=>setTimeout(()=>f({timeRemaining:()=>6}),60));
 function warm(vis){const id=++idl;let i=0;const f=dl=>{if(id!=idl||TR)return;while(i<vis.length&&dl.timeRemaining()>3){const[b,,,s]=vis[i++];if(s&&s<200)sprite(b,f0(b)>.5,true)}if(i<vis.length)ric(f)};ric(f)}
-const f0=b=>SUN.on?0:b.a!=null?1:0,seen=b=>{if((b.pv??0)<.02)return null;const x=(b.px-ox)*z,y=(b.py-oy)*z,s=big(b),m=Math.max(s*.75,sym(b)*2)+4;return x<-m||y<-m||x>W+m||y>H+m?null:[b,x,y,s]};
+const f0=b=>b.a!=null?1:0,seen=b=>{if((b.pv??0)<.02)return null;const x=(b.px-ox)*z,y=(b.py-oy)*z,s=big(b),m=Math.max(s*.75,sym(b)*2)+4;return x<-m||y<-m||x>W+m||y>H+m?null:[b,x,y,s]};
 let slow=0;const quick=()=>{draw(1,true);clearTimeout(slow);slow=setTimeout(()=>draw(1),140)};
-const bkey=()=>[z,ox,oy,W,H,DP,L,LID,SUN.on,PC,THM].join();
+const bkey=()=>[z,ox,oy,W,H,DP,L,LID,PC,THM].join();
 function draw(done,qk){const k=bkey();if(!done||qk){BK='';base(done,true)}else if(k!=BK){base(done,false);BK=k}over()}
 /* static layer: grid, all marks, texts */
 function base(done,mv){const d=DP;g=g1;g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,W,H);g.font='400 14px Inter,Arial';
@@ -315,9 +295,9 @@ function base(done,mv){const d=DP;g=g1;g.setTransform(d,0,0,d,0,0);g.clearRect(0
 }
 /* moving layer: buildings on the selected position, record and pointer marks, names */
 function over(){const d=DP;g=g2;g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,W,H);SPT=0;
-  if(SUN.on||sel||hov){const vis=[];for(const b of B)if(b==sel||b==hov||SUN.on&&b.h>.02){const q=seen(b);if(q)vis.push(q)}
+  if(sel||hov){const vis=[];for(const b of B)if(b==sel||b==hov){const q=seen(b);if(q)vis.push(q)}
     for(const[b,x,y,s]of vis){const on=b==sel||b==hov;g.globalAlpha=b.pv;mark(b,x,y,s,false,on?1:b.h,on,true)}
-    if(SUN.on&&!L){g.lineWidth=.6;g.strokeStyle=col.ink;const l=Math.min(90,(W<700?11:26)*Math.pow(z,.5));for(const[b,x,y,s]of vis)if(b.h>.02&&b.dir!=null){g.globalAlpha=b.pv*b.h*.7;const a=(b.dir+b.a)*Math.PI/180,q=Math.max(s*.6,4);g.beginPath();g.moveTo(x+q*Math.cos(a),y+q*Math.sin(a));g.lineTo(x+(q+l)*Math.cos(a),y+(q+l)*Math.sin(a));g.stroke()}}g.globalAlpha=1}
+    g.globalAlpha=1}
   g.font='400 13px Inter,Arial';if(!TR&&z<6)for(const l of labs)if(l[3]==3&&!big(l[4])){const b=l[4],x=(b.px-ox)*z,y=(b.py-oy)*z,w=g.measureText(l[2]).width;g.fillStyle=col.bg;g.globalAlpha=.86;g.fillRect(x+9,y-9,w+6,17);g.globalAlpha=1;g.fillStyle=col.ink;g.fillText(l[2],x+12,y+4)}
   const b=hov;if(b&&b.v){const x=(b.px-ox)*z,y=(b.py-oy)*z,t=(b.m?b.m+'  ':'')+b.n+'  '+T[b.t]+(b.a==null?'':'  '+deg(b.a));g.font='400 14px Inter,Arial';const w=g.measureText(t).width+14,X=Math.min(W-w,Math.max(0,x+14)),Y=Math.max(4,y-34);g.fillStyle=col.ink;g.fillRect(X,Y,w,24);g.fillStyle=col.bg;g.fillText(t,X+7,Y+17)}}
 const zs=()=>{cv.style.touchAction=z>1?'none':'pan-y';cv.classList.toggle('z',z>1);$('zr').hidden=z==1};
@@ -336,29 +316,7 @@ cv.onpointermove=e=>{const p=pts.get(e.pointerId);if(!p){if(e.pointerType=='mous
 cv.onpointerup=e=>{const one=pts.size==1;pts.delete(e.pointerId);if(!one||mv>6)return;if(e.timeStamp-last<350){last=0;return fly(2.6,e.offsetX,e.offsetY)}last=e.timeStamp;const b=at(e.offsetX,e.offsetY);if(b)open(b)};
 cv.onpointercancel=e=>pts.delete(e.pointerId);cv.onpointerleave=()=>{if(hov){hov=null;over()}};
 
-/* sun and horizon. Meeus low-precision solar position; proleptic Gregorian dates */
-const LAT=21.17*Math.PI/180,HE=.5,HW=1,RD=Math.PI/180,MO=['January','February','March','April','May','June','July','August','September','October','November','December'],MC=[0,31,59,90,120,151,181,212,243,273,304,334];
-const SUN={on:false,day:99,year:1150,mode:'front',tol:1.5,tgt:null,stars:false,play:false};let Y=null,SQ=[],HN=0,EXP=0,OBS=0,hraf=0;
-const jd0=y=>{const q=y-1;return 1721425.5+365*q+Math.floor(q/4)-Math.floor(q/100)+Math.floor(q/400)};
-const decl=jd=>{const t=(jd-2451545)/36525,L0=280.46646+36000.76983*t,M=(357.52911+35999.05029*t)*RD,l=(L0+(1.914602-.004817*t)*Math.sin(M)+.019993*Math.sin(2*M))*RD,e=(23.439291-.0130042*t)*RD;return Math.asin(Math.sin(e)*Math.sin(l))};
-const refr=h=>1/Math.tan((h+7.31/(h+4.4))*RD)/60;
-const azi=(d,h)=>{const a=(h-refr(h))*RD;return Math.acos(Math.max(-1,Math.min(1,(Math.sin(d)-Math.sin(LAT)*Math.sin(a))/(Math.cos(LAT)*Math.cos(a)))))/RD};
-function yearTab(){const J0=jd0(SUN.year),R=[],S=[],D=[];for(let d=0;d<365;d++){const a=decl(J0+d-.33/24*1),b=decl(J0+d+11.67/24);R.push(azi(a,HE));S.push(360-azi(b,HW));D.push(decl(J0+d+5.67/24)/RD)}
-  let mx=0,mn=0;D.forEach((v,i)=>{if(v>D[mx])mx=i;if(v<D[mn])mn=i});const x=v=>D.map((_,i)=>i).filter(i=>i&&(D[i-1]-v)*(D[i]-v)<=0&&D[i-1]!=v).map(i=>Math.abs(D[i-1]-v)<Math.abs(D[i]-v)?i-1:i),eq=x(0),zn=x(LAT/RD);
-  const ny=1954168.050623+365.2587564814*(SUN.year-638),nd=Math.floor(ny+.5+.264-J0-.5);
-  Y={R,S,D,ev:[['June solstice',mx],['December solstice',mn],...eq.map((d,i)=>[i?'September equinox':'March equinox',d]),...zn.map(d=>['Zenith sun',d]),['Burmese New Year',Math.max(0,nd)]]}}
-const jul=()=>SUN.year<1100?6:SUN.year<1200?7:8,md=d=>{d=(d%365+365)%365;let m=11;while(MC[m]>d)m--;return `${d-MC[m]+1} ${MO[m]}`};
-const aims=()=>SUN.tgt?[SUN.tgt.e-90,SUN.tgt.w==null?999:SUN.tgt.w-270]:[Y.R[Math.round(SUN.day)%365]-90,Y.S[Math.round(SUN.day)%365]-270];
-/* pools: axes with a known entrance and coordinates, per 500 m square */
-function pools(){const o={};HN=0;for(const b of B){b.dir=null;if(b.a==null||!b.e)continue;b.dir=ANG[b.e];if(has(b)&&pass(b)){(o[sqk(b)]??=[]).push(b);HN++}}SQ=Object.values(o).map(v=>({a:v.map(b=>b.a),E:v.filter(b=>b.e=='E').length,W:v.filter(b=>b.e=='W').length}))}
-const near=(a,t)=>Math.abs(a-t)<=SUN.tol;
-function aimAll(){const[tr,ts]=aims(),fr=SUN.mode=='front',te=fr?tr:ts,tw=fr?ts:tr;OBS=0;for(const b of B){b.ht=SUN.on&&b.a!=null&&(b.e=='E'&&near(b.a,te)||b.e=='W'&&near(b.a,tw))?1:0;if(b.ht&&has(b)&&pass(b))OBS++;if(b.e){b.dir=ANG[b.e]+(fr?0:180)}}
-  EXP=0;for(const q of SQ){let e=0,w=0;for(const a of q.a){if(near(a,te))e++;if(near(a,tw))w++}EXP+=(q.E*e+q.W*w)/q.a.length}}
-function ease(){let run=false;for(const b of B){const d=b.ht-(b.h||0);if(Math.abs(d)<.02||RM)b.h=b.ht;else{b.h=(b.h||0)+d*.28;run=true}}return run}
-function pump(){cancelAnimationFrame(hraf);const f=()=>{const r=ease();if(!TR)draw(1);if(r)hraf=requestAnimationFrame(f)};f()}
-let hx=[],yx=null,sr_=0;
-function sunTo(d,tgt){SUN.on=true;if(tgt)SUN.tgt=tgt;else{SUN.tgt=null;SUN.day=((d%365)+365)%365}sync()}
-function sync(){aimAll();needle();read();pump();if(sel)light()}
+const RD=Math.PI/180;
 /* event labels: side and row chosen so that no label lies on another event's line */
 function place(E,w,cs){const n=E.length,T=E.map(e=>cs.measureText(e.n).width+9);let best=null;
   const run=(m,loose)=>{const f=E.map((e,i)=>m>>i&1),l=E.map((e,i)=>f[i]?e.x-T[i]:e.x),r=l.map((v,i)=>v+T[i]);if(!loose&&l.some((v,i)=>v<-2||r[i]>w+4))return;
@@ -366,68 +324,6 @@ function place(E,w,cs){const n=E.length,T=E.map(e=>cs.measureText(e.n).width+9);
     while(left){let ok=false;for(let j=0;j<n;j++)if(q[j]<0&&pre[j].every(i=>q[i]>=0)){let k=Math.max(-1,...pre[j].map(i=>q[i]))+1;while(E.some((_,i)=>q[i]==k&&l[i]<r[j]+4&&r[i]+4>l[j]))k++;q[j]=k;left--;ok=true}if(!ok)return}
     const c=Math.max(...q)*10+f.reduce((a,b)=>a+b,0)+(loose?l.filter((v,i)=>v<-2||r[i]>w+4).length*100:0);if(!best||c<best.c)best={c,q,f}};
   for(let m=0;m<1<<n;m++)run(m);if(!best)for(let m=0;m<1<<n;m++)run(m,true);E.forEach((e,i)=>{e.q=best?best.q[i]:i;e.f=!!best?.f[i]});return n?Math.max(...E.map(e=>e.q))+1:0}
-/* drawing */
-function horizon(){const w=$('hz').clientWidth;if(!w)return;const st=w<760,hw=st?w:(w-48)/2,A0=57,A1=123,cs=document.createElement('canvas').getContext('2d');cs.font='13px Inter,Arial';hx=[];let o='',top=0;
-  const M=(CE?.events||[]).filter(e=>e.kind=='moon'),MB=(CE?.back?.events||[]).filter(e=>e.kind=='moon'),sn=l=>l.replace(/^Moon(rise|set), (major|minor) standstill, (north|south)/,(m,a,b,c)=>`Moon, ${b} ${c}`);
-  const fr=SUN.mode=='front',sides=[0,1].map(i=>{const X=a=>(a-(i?180:0)-A0)/(A1-A0)*hw,arr=i?Y.S:Y.R,seen={},E=[];
-    for(const[n,d]of Y.ev){const m=n.replace('March equinox','Equinox').replace('September equinox','Equinox');if(seen[m])continue;seen[m]=1;E.push({n:m,x:X(arr[d]),d,k:'s'})}
-    (i?MB:M).forEach((e,j)=>{const az=(i?270:90)+e.azimuth_turn,s=sn(e.label),oth=(i?M:MB).find(q=>sn(q.label)==s);E.push({n:s,x:X(az),k:'m',t:{n:e.label.replace(/^Moon(rise|set), /,'Moon, '),e:90+(i?oth?.azimuth_turn??900:e.azimuth_turn),w:270+(i?e.azimuth_turn:oth?.azimuth_turn??900)}})});
-    E.sort((a,b)=>a.x-b.x);top=Math.max(top,place(E,hw,cs));return{X,E,i}});
-  const lh=16,bh=54,H1=top*lh+bh+44;
-  sides.forEach(({X,E,i})=>{const dx=st?0:i*(hw+48),dy=st?i*(H1+6):0,y=top*lh+bh+14,base=i?270:90,side=i^(fr?0:1)?'W':'E',hist={};
-    for(const b of B)if(b.a!=null&&b.e==side&&pass(b)){const q=Math.floor(b.a);hist[q]=(hist[q]||0)+1}const mh=Math.max(8,...Object.values(hist));
-    o+=`<g transform="translate(${dx} ${dy})" data-i="${i}"><rect class="band" y="${y-bh}" height="${bh}" fill="var(--plate)" stroke="var(--soft)" stroke-width=".6" width="0"/>`;
-    for(const q in hist){const x=X(base+ +q);if(x>=0&&x<hw)o+=`<rect x="${x}" y="${y-hist[q]/mh*(bh-6)}" width="${Math.max(1,hw/(A1-A0)-1)}" height="${hist[q]/mh*(bh-6)}" fill="var(--soft)"/>`}
-    for(const e of E)o+=`<g class="ev" tabindex="0" role="button" aria-label="${e.n}" data-k="${e.k}" data-n="${e.n}" ${e.k=='s'?`data-d="${e.d}"`:`data-e="${e.t.e}" data-w="${e.t.w}" data-l="${esc(e.t.n)}"`}><path d="M${e.x} ${e.q*lh+4}V${y}" stroke="var(--ink)" stroke-width=".7" ${e.k=='m'?'stroke-dasharray="4 3"':''}/><rect x="${e.f?e.x-cs.measureText(e.n).width-9:e.x-4}" y="${e.q*lh}" width="${cs.measureText(e.n).width+13}" height="${lh}" fill="transparent"/><text x="${e.x+(e.f?-4:4)}" y="${e.q*lh+13}" text-anchor="${e.f?'end':'start'}">${e.n}</text></g>`;
-    if(SUN.stars)for(const e of((i?CE?.back:CE)?.events||[]).filter(e=>e.kind=='star')){const x=X(base+e.azimuth_turn);if(x>0&&x<hw){const nm=e.label.replace(/, (rising|setting)$/,''),ot=((i?CE:CE.back)?.events||[]).find(q=>q.label.replace(/, (rising|setting)$/,'')==nm);o+=`<g class="ev" tabindex="0" role="button" aria-label="${esc(nm)}" data-k="m" data-e="${90+(i?ot?.azimuth_turn??900:e.azimuth_turn)}" data-w="${270+(i?e.azimuth_turn:ot?.azimuth_turn??900)}" data-l="${esc(nm)}"><circle cx="${x}" cy="${y-bh-2}" r="9" fill="transparent"/><circle cx="${x}" cy="${y-bh-2}" r="2.6" fill="var(--bg)" stroke="var(--ink)"/><title>${esc(nm)}, ${(base+e.azimuth_turn).toFixed(1)}°</title></g>`}}
-    o+=`<path d="M0 ${y}H${hw}" stroke="var(--ink)"/>`;for(let a=60;a<=120;a+=10)o+=`<path d="M${X(a+(i?180:0))} ${y}v5" stroke="var(--ink)"/><text x="${X(a+(i?180:0))}" y="${y+19}" text-anchor="middle">${a==90?(i?'West 270°':'East 90°'):a+(i?180:0)+'°'}</text>`;
-    o+=`<rect class="grab" x="0" y="${y-22}" width="${hw}" height="30" fill="transparent"/><circle class="disc" cy="${y-8}" r="8" fill="var(--ink)" pointer-events="none"/></g>`;hx[i]={X,hw,dx,dy,y,A0,A1}});
-  const yy=(st?2*H1+6:H1)+16,yw=w-16,Xd=d=>8+d/364*yw;yx={Xd,yw};
-  let q=`<g id="yr" tabindex="0" role="slider" aria-label="Day of the year" aria-valuemin="1" aria-valuemax="365"><rect x="0" y="${yy-22}" width="${w}" height="44" fill="transparent"/><path d="M8 ${yy}H${8+yw}" stroke="var(--ink)"/>`;
-  MC.forEach((d,i)=>q+=`<path d="M${Xd(d)} ${yy-4}v8" stroke="var(--ink)"/><text x="${Xd(d)+3}" y="${yy+19}">${w<760?MO[i][0]:MO[i].slice(0,3)}</text>`);for(const[n,d]of Y.ev)q+=`<path d="M${Xd(d)} ${yy-11}V${yy}" stroke="var(--ink)" stroke-width=".7"><title>${n}, ${md(d)}</title></path>`;
-  q+=`<circle id="yd" cy="${yy}" r="8" fill="var(--ink)"/></g>`;
-  $('hz').innerHTML=`<svg height="${yy+24}" aria-label="Eastern and western horizon with the position of the sun and the distribution of building axes">${o}${q}</svg>`;
-  $('hz').querySelectorAll('.ev').forEach(e=>key(e,()=>{if(event?.detail)e.blur();stopPlay();e.dataset.k=='s'?glide(+e.dataset.d):sunTo(0,{n:e.dataset.l,e:+e.dataset.e,w:+e.dataset.w})}));
-  const yr=$('yr'),pt=e=>e.clientX-$('hz').getBoundingClientRect().left;
-  const drag=(el,f)=>{el.onpointerdown=e=>{stopPlay();el.setPointerCapture(e.pointerId);SUN.drag=true;f(pt(e))};el.onpointermove=e=>{if(!SUN.drag||!el.hasPointerCapture(e.pointerId))return;sr_=pt(e);if(!drag.q){drag.q=1;requestAnimationFrame(()=>{drag.q=0;f(sr_)})}};el.onpointerup=el.onpointercancel=()=>{SUN.drag=false;pump()}};
-  drag(yr,x=>sunTo(Math.max(0,Math.min(364,(x-8)/yw*364))));
-  $('hz').querySelectorAll('.grab').forEach((el,i)=>{const h=hx[i],arr=i?Y.S:Y.R;drag(el,x=>{const a=(x-h.dx)/h.hw*(A1-A0)+A0+(i?180:0);let m=1e9,k=0;for(let d=0;d<365;d++){const dd=Math.min(Math.abs(d-SUN.day),365-Math.abs(d-SUN.day)),v=Math.abs(arr[d]-a)+dd*.012;if(v<m){m=v;k=d}}sunTo(k)})});
-  yr.onkeydown=e=>{const v={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1,PageUp:30,PageDown:-30}[e.key];if(v){stopPlay();sunTo(Math.round(SUN.day)+v)}else if(e.key=='Home')sunTo(0);else if(e.key=='End')sunTo(364);else return;e.preventDefault()};
-  needle()}
-function needle(){if(!yx)return;const d=Math.round(SUN.day)%365,on=SUN.on,az=SUN.tgt?[SUN.tgt.e,SUN.tgt.w]:[Y.R[d],Y.S[d]];$('yd').setAttribute('cx',yx.Xd(SUN.day));$('yd').setAttribute('fill',on&&!SUN.tgt?'var(--ink)':'var(--bg)');$('yd').setAttribute('stroke','var(--ink)');
-  $('hz').querySelectorAll('g[data-i]').forEach((q,i)=>{const h=hx[i],x=h.X(az[i]),c=q.querySelector('.disc'),b=q.querySelector('.band'),k=h.hw/(h.A1-h.A0),vis=x>-9&&x<h.hw+9;c.setAttribute('cx',vis?x:-99);c.style.display=vis?'':'none';c.setAttribute('fill',on?(SUN.tgt?'var(--bg)':'var(--ink)'):'var(--bg)');c.setAttribute('stroke','var(--ink)');const l=Math.max(0,x-SUN.tol*k),r=Math.min(h.hw,x+SUN.tol*k);b.setAttribute('x',l);b.setAttribute('width',on&&r>l?r-l:0)});
-  $('hz').querySelectorAll('.ev').forEach(e=>e.classList.toggle('on',on&&(SUN.tgt?e.dataset.l==SUN.tgt.n:+e.dataset.d==d)));
-  $('yr').setAttribute('aria-valuenow',d+1);$('yr').setAttribute('aria-valuetext',md(d))}
-function read(){$('l1').textContent=SUN.on?'axis within tolerance of the selected position':'orientation measured, drawn at measured angle';$('l2').textContent=SUN.on?'other buildings':'orientation not measured, drawn to cardinal axes';
-  const d=Math.round(SUN.day)%365,t=SUN.tgt,f=v=>v>400?'–':v.toFixed(1)+'°';
-  const c=[t?[esc(t.n),'position on the horizon, not a date']:[`${md(d)} ${SUN.year}`,`Gregorian. Julian: ${md(d-jul())}`],t?[`Rising azimuth ${f(t.e)}`,`Setting azimuth ${f(t.w)}`]:[`Sunrise azimuth ${f(Y.R[d])}`,`Sunset azimuth ${f(Y.S[d])}. Declination ${Y.D[d].toFixed(1).replace('-0.0','0.0').replace('-','−')}°`],
-   SUN.on?[`${nf(OBS)} of ${nf(HN)} axes within ${SUN.tol}°`,`Expected at random within 500 m squares: ${EXP.toFixed(1)}`]:['No date selected','Move the disc along the horizon or the year'],
-   [SUN.mode=='front'?'Entrance side':'Side opposite the entrance','Direction compared with the sun']];
-  $('rd').innerHTML=c.map(q=>`<div>${q[0]}<br><span class="m">${q[1]}</span></div>`).join('')}
-function ctl(){const b=(t,on,k)=>`<button data-k="${k}" aria-pressed="${!!on}">${t}</button>`,st=(t,k,v)=>`<span class="st"><span class="m">${t}</span><button data-k="${k}-" aria-label="${t}, decrease">−</button><span>${v}</span><button data-k="${k}+" aria-label="${t}, increase">+</button></span>`;
-  $('sc2').innerHTML=b('Front of building',SUN.mode=='front','front')+b('Rear of building',SUN.mode=='rear','rear')+st('Tolerance','t',SUN.tol.toFixed(1)+'°')+st('Year','y',SUN.year)+(CE?b('Stars',SUN.stars,'stars'):'')+(RM?'':b(SUN.play?'Stop':'Run through year',SUN.play,'play'))+(SUN.on?b('Off',false,'off'):'');
-  $('sc2').querySelectorAll('button').forEach(e=>e.onclick=()=>{const k=e.dataset.k;if(k=='front'||k=='rear'){SUN.mode=k;SUN.on=true;horizon()}else if(k=='t+'||k=='t-')SUN.tol=Math.max(.5,Math.min(5,SUN.tol+(k=='t+'?.5:-.5)));else if(k=='y+'||k=='y-'){SUN.year=Math.max(1050,Math.min(1300,SUN.year+(k=='y+'?25:-25)));yearTab();horizon()}else if(k=='stars'){SUN.stars=!SUN.stars;horizon()}else if(k=='play'){SUN.play?stopPlay():play()}else{stopPlay();SUN.on=false;SUN.tgt=null}ctl();sync();$('sc2').querySelector(`[data-k="${k}"]`)?.focus({preventScroll:true})})}
-function play(){SUN.play=true;SUN.on=true;SUN.tgt=null;let l=performance.now();const f=n=>{if(!SUN.play)return;const d0=Math.round(SUN.day);SUN.day=(SUN.day+Math.min(60,n-l)*.022)%365;l=n;if(Math.round(SUN.day)!=d0){aimAll();read()}needle();ease();if(!TR)draw(1);requestAnimationFrame(f)};requestAnimationFrame(f)}
-function stopPlay(){if(SUN.play){SUN.play=false;ctl();pump();if(sel)light()}}
-let gl=0;function glide(d){const a=SUN.on&&!SUN.tgt?SUN.day:d,t=performance.now();cancelAnimationFrame(gl);if(RM||a==d){sunTo(d);ctl();return}SUN.on=true;ctl();const f=n=>{const u=Math.min(1,(n-t)/700),e=1-Math.pow(1-u,3);sunTo(a+(d-a)*e);if(u<1)gl=requestAnimationFrame(f)};gl=requestAnimationFrame(f)}
-
-/* light through the entrance, from the traced plan */
-function opening(b){const p=PL[b.n];if(!p||p[4]=='l'||!b.e)return null;if(p.o!==undefined)return p.o;p.o=null;
-  const m=dim(p)+2,k=Math.min(24,900/m),N=Math.ceil(m*k),c=document.createElement('canvas');c.width=c.height=N;const x=c.getContext('2d',{willReadFrequently:true});x.translate(N/2,N/2);x.scale(k,k);x.rotate(-ANG[b.e]*RD);x.fill(new Path2D(p[3]),'evenodd');const D=x.getImageData(0,0,N,N).data;
-  const w=(u,v)=>{const i=Math.round(N/2+u*k),j=Math.round(N/2+v*k);return i>=0&&j>=0&&i<N&&j<N&&D[4*(j*N+i)+3]>127},E=m/2-1/k,dl=1/k;
-  let best=[-1,0,0];for(let v=-m*.22;v<=m*.22;v+=dl){let u=E;while(u>-E&&!w(u,v)&&!w(u,v+.12)&&!w(u,v-.12))u-=dl;const l=E-u;if(l>best[0]+.02)best=[l,v,u,1,v];else if(l>best[0]-.02&&best[3]){best[4]=v}}
-  const v0=(best[1]+best[4])/2,back=best[2];if(back<-E+2*dl)return null;const obs=back+.5;
-  const free=a=>{const cx=Math.cos(a*RD),sy=Math.sin(a*RD);for(let t=0;;t+=dl){const u=obs+t*cx,v=v0+t*sy;if(u>=E||Math.abs(v)>=E)return true;if(w(u,v))return false}};if(!free(0))return null;
-  let lo=0,hi=0;while(hi<75&&free(hi+.2))hi+=.2;while(lo>-75&&free(lo-.2))lo-=.2;
-  let nr=1e9,dj=null;for(let u=obs+.2;u<E;u+=dl){let a=v0,q=v0;while(!w(u,a)&&a>-E)a-=dl;while(!w(u,q)&&q<E)q+=dl;if(a>-E+dl&&q<E-dl&&q-a<nr-.01){nr=q-a;dj=[u,a+dl,q-dl]}}
-  if(!dj)return null;return p.o={lo,hi,v0,obs,back,dj,w,E,dl}}
-function light(){const b=sel,g0=$('lt'),o=opening(b);if(!g0)return;const s=$('dsb');if(!o||b.a==null){g0.innerHTML='';if(s)s.innerHTML=b.a==null?'':'';return}
-  const fr=front(b),east=fr>0&&fr<180,arr=east?Y.R:Y.S,inn=arr.map(a=>{const q=((a-fr+540)%360)-180;return q>=o.lo&&q<=o.hi}),nd=inn.filter(Boolean).length,W0=274;let dd='';inn.forEach((v,i)=>{if(v)dd+=`M${i/365*W0} 3h${W0/365+.2}v9h${-W0/365-.2}z`});
-  $('ds').innerHTML=`<path d="${dd}" fill="var(--ink)"/><path d="M0 12.5H${W0}${MC.map(d=>`M${d/365*W0} 12v4`).join('')}" stroke="var(--ink)" stroke-width=".8"/>${SUN.on&&!SUN.tgt?`<path d="M${SUN.day/365*W0} 0V17" stroke="var(--ink)" stroke-width="1.6"/>`:''}${[0,3,6,9].map(m=>`<text x="${MC[m]/365*W0+2}" y="27">${MO[m].slice(0,3)}</text>`).join('')}`;
-  s.textContent=`${nd?`${nd} days per year with ${east?'sunrise':'sunset'} inside the entrance`:'No sunrise or sunset inside the entrance'}, seen from an assumed image position. Opening ${(o.hi-o.lo).toFixed(0)}°.`;
-  g0.innerHTML='';if(!SUN.on)return;const t=SUN.tgt?(east?SUN.tgt.e:SUN.tgt.w):arr[Math.round(SUN.day)%365],q=((t-fr+540)%360)-180;if(Math.abs(q)>70)return;
-  const cx=Math.cos(q*RD),sy=Math.sin(q*RD),[u,a,c]=o.dj,inr=[],otr=[];for(let i=0;i<=36;i++){const v=a+(c-a)*i/36;let T0=0,uu=u,vv=v;while(T0<60&&!o.w(uu,vv)&&Math.abs(uu)<o.E&&Math.abs(vv)<o.E){T0+=o.dl;uu=u-T0*cx;vv=v-T0*sy}let t1=0;uu=u;vv=v;let blk=false;while(uu<o.E&&Math.abs(vv)<o.E){t1+=o.dl;uu=u+t1*cx;vv=v+t1*sy;if(o.w(uu,vv)){blk=true;break}}if(blk)continue;inr.push([u-T0*cx,v-T0*sy]);otr.push([u+80*cx,v+80*sy])}
-  if(inr.length>1)g0.innerHTML=`<path transform="rotate(${ANG[b.e]})" d="M${[...otr,...inr.reverse()].map(p=>p[0].toFixed(2)+' '+p[1].toFixed(2)).join('L')}Z" fill="var(--ink)" fill-opacity=".2"/>`}
 
 /* record */
 function shut(){$('card').classList.remove('on');sel=null;draw(1)}
@@ -437,9 +333,9 @@ function open(b){sel=b;const p=PL[b.n],c=$('card'),fr=front(b),kn=!!b.e,dir=kn?A
   c.innerHTML=`<button id="x" aria-label="Close record">×</button><h3>${b.m?esc(b.m)+', ':''}no. ${b.n}</h3><span class="m">${p?`Traced plan, ${p[1]} × ${p[2]} m${p[5]=='partial'?'. Part of the walls only':''}`:''}</span>
   <svg viewBox="${-w/2} ${-h/2} ${w} ${h}" role="img" aria-label="Plan with north arrow and axis">${b.a==null&&!p?'':`<path d="M${-ux*(R+32)} ${-uy*(R+8)}L${ux*(R+32)} ${uy*(R+8)}" stroke="var(--ink)" stroke-width=".7" ${b.a==null?'stroke-dasharray="3 3"':''}/>`}${p?`<g transform="rotate(${b.a||0}) scale(${k})"><g id="lt"></g><path d="${p[3]}" ${p[4]=='l'?`fill="none" stroke="currentColor" stroke-width="${.7/k}"`:'fill="currentColor" fill-rule="evenodd"'}/></g><path d="M${-w/2+.5} ${h/2-7}v6M${-w/2} ${h/2-4}h${u*k}m-.5 -3v6" stroke="var(--ink)" fill="none"/><text x="${-w/2+u*k+6}" y="${h/2}">${u} m</text>`:''}
   <path d="M${w/2-8} ${-h/2+34}V${-h/2+2}M${w/2-11.5} ${-h/2+9}L${w/2-8} ${-h/2+1}L${w/2-4.5} ${-h/2+9}" stroke="var(--ink)" fill="none"/><text x="${w/2-8}" y="${-h/2+47}" text-anchor="middle">N</text>${fr==null?'':end(1,Math.round(fr)+'°')+end(-1,Math.round(mod(fr+180))+'°')}</svg>
-  ${p&&b.a!=null&&b.e&&opening(b)?'<svg id="ds" viewBox="0 0 274 29" style="height:auto;margin:2px 0 4px" role="img" aria-label="Days of the year with the sun inside the entrance opening"></svg><span id="dsb" class="m" style="display:block;font-size:13px;margin-bottom:8px"></span>':''}<dl><dt>Plan type</dt><dd>${T[b.t]}</dd><dt>Entrance</dt><dd>${DN[b.e]||'Not given'}</dd><dt>Orientation</dt><dd>${b.a==null?'Not measured, plan drawn to the page':deg(b.a,1)+(b.r=='s'?', satellite outline':b.r=='g'?', surveyed plan':'')}</dd>${fr==null?'':`<dt>${kn?'Front':'East end'}</dt><dd>azimuth ${az(fr)}</dd><dt>${kn?'Rear':'West end'}</dt><dd>azimuth ${az(mod(fr+180))}</dd>`}<dt>Century</dt><dd>${b.c?b.c+'th':'Undated'}</dd><dt>Size class</dt><dd>${SZ[b.s]}</dd>${b.i?`<dt>Inner room</dt><dd>${b.i} × ${b.j} m</dd>`:''}${has(b)?`<dt>Grid, km</dt><dd>N ${b.y} E ${b.x}</dd>`:''}${p?.[5]?`<dt>Plan status</dt><dd>${esc(p[5])}</dd>`:''}</dl>
+  <dl><dt>Plan type</dt><dd>${T[b.t]}</dd><dt>Entrance</dt><dd>${DN[b.e]||'Not given'}</dd><dt>Orientation</dt><dd>${b.r=='z'?'Unclear, survey arrow without an angle':b.a==null?'Not measured':deg(b.a,1)+(b.r=='s'?', satellite outline':b.r=='g'?', surveyed plan':'')}</dd>${fr==null?'':`<dt>${kn?'Front':'East end'}</dt><dd>azimuth ${az(fr)}</dd><dt>${kn?'Rear':'West end'}</dt><dd>azimuth ${az(mod(fr+180))}</dd>`}<dt>Century</dt><dd>${b.c?b.c+'th':'Undated'}</dd><dt>Size class</dt><dd>${SZ[b.s]}</dd>${b.i?`<dt>Inner room</dt><dd>${b.i} × ${b.j} m</dd>`:''}${has(b)?`<dt>Grid, km</dt><dd>N ${b.y} E ${b.x}</dd>`:''}${p?.[5]?`<dt>Plan status</dt><dd>${esc(p[5])}</dd>`:''}</dl>
   <a href="https://unesdoc.unesco.org/ark:/48223/pf0000${REC[b.o]}">Inventory, vol. ${b.o}</a>, file page ${b.g}`;
-  c.classList.add('on');$('x').onclick=shut;if($('ds')){light();$('ds').onclick=e=>{const q=$('ds').getBoundingClientRect();glide(Math.min(364,Math.floor((e.clientX-q.left)/q.width*365)))}}draw(1)}
+  c.classList.add('on');$('x').onclick=shut;draw(1)}
 addEventListener('keydown',e=>{if(e.key=='Escape'&&sel)shut()});
 
 /* filters */
@@ -476,7 +372,7 @@ let qt;$('q').oninput=e=>{clearTimeout(qt);qt=setTimeout(()=>{Q=e.target.value.t
 $('clr').onclick=()=>{for(const k in F)F[k].clear();Q='';$('q').value='';change()};
 const ord=()=>[...$('order').children].forEach((b,j)=>{if(j<LAY.length)b.setAttribute('aria-pressed',L==j);else{b.hidden=!L;b.setAttribute('aria-pressed',ONE)}});
 function lay(i){L=i;ord();$('card').classList.remove('on');sel=hov=null;go()}
-function change(){lim=20;const n=B.filter(b=>pass(b)).length,any=Q||Object.values(F).some(s=>s.size);$('cnt').textContent=`${nf(n)}${any?' of '+nf(B.length):''} building${n==1&&!any?'':'s'}`;$('clr').hidden=!any;plates();door();fan();cent();index();dlb();pools();aimAll();horizon();read();for(const b of B)b.h=b.ht;lay(L)}
+function change(){lim=20;const n=B.filter(b=>pass(b)).length,any=Q||Object.values(F).some(s=>s.size);$('cnt').textContent=`${nf(n)}${any?' of '+nf(B.length):''} building${n==1&&!any?'':'s'}`;$('clr').hidden=!any;plates();door();fan();cent();index();dlb();lay(L)}
 
 /* statistics, all from the loaded table */
 let seed=7;const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
@@ -498,18 +394,18 @@ function stats(){const M=B.filter(b=>b.a!=null),tem=b=>b.t<7;
   const A0=-35,A1=20,X=v=>((Math.max(A0,Math.min(A1,v))-A0)/(A1-A0)*100).toFixed(2);
   $('fs').innerHTML=`<div class="sq m"><span>Square</span><span class="ax"><span>${-A0}° N</span><span>${A1}° S</span></span><b>n</b><b>Mean</b></div>`+big.map(([k,a])=>{const[n,e]=k.split('_');return `<div class="sq"><span>N ${(n/2).toFixed(1)} E ${(e/2).toFixed(1)}</span><svg preserveAspectRatio="none" viewBox="0 0 100 10" aria-hidden="true"><path d="M${X(0)} -1V11" stroke="var(--mute)" stroke-width=".7" ${NS}/><path d="${a.map(v=>`M${X(v)} 1.5V8.5`).join('')}" stroke="var(--ink)" ${NS} opacity=".45"/><path d="M${X(mean(a))} 0V10" stroke="var(--ink)" ${NS} stroke-width="3"/></svg><b>${a.length}</b><b>${deg(mean(a))}</b></div>`}).join('');
   const s=M.filter(b=>b.r=='s').length,gr=M.filter(b=>b.r=='g').length;
-  $('mo').textContent=`${nf(M.length)} of ${nf(B.length)} entries have a measured orientation: ${nf(gr)} from the north arrow of the surveyed plan, ${nf(s)} from a satellite-traced outline matched by coordinates. Directions that the survey leaves unclear are not included. The inventory does not state whether its north is magnetic or true.`;
-  $('lead').textContent=`${nf(B.length)} temples, stupas and monasteries of the Pichard inventory, ${nf(M.length)} with a measured orientation. The drawings below are filters.`}
+  $('mo').textContent=`${nf(M.length)} of ${nf(B.length)} entries have a measured orientation: ${nf(gr)} from the north arrow of the surveyed plan, ${nf(s)} from a satellite-traced outline matched by coordinates. ${nf(B.filter(b=>b.r=='z').length)} more have a vertical arrow without an angle. They stay in the table, marked unclear, and are not counted. The inventory does not state whether its north is magnetic or true.`;
+  $('lead').textContent=`All ${nf(B.length)} temples, stupas, monasteries and mounds of the Pichard inventory. ${nf(M.length)} have a measured orientation. The drawings below are filters.`}
 
 /* celestial events, from celestial.json */
-let CE=null,CB=0;function celest(){if(!CE)return;$('cels').hidden=false;const k=CE.back,S=[...$('celt').children];$('celt').hidden=!k;S.forEach((b,i)=>{b.setAttribute('aria-pressed',i==CB);b.onclick=()=>{CB=i;celest()}});$('cel').innerHTML=hor(CB?k:CE,!!CB);
+let CE=null;function celest(){if(!CE)return;$('cels').hidden=false;const k=CE.back;$('cel').innerHTML=hor(CE,false);const t0=k?.tests?.[0];$('nul').textContent=`Null result. No sun, moon or star event attracts the axes of east-entrance temples, at the front or the rear, beyond the local layout (p = ${(+t0?.p).toFixed(2)}).`;
   $('mce').innerHTML=[CE,k].filter(Boolean).map((C,i)=>`${k?`<h3>${i?'Rear of the axis':'Front of the axis'}</h3>`:''}${(C.text||[]).map(t=>`<p>${esc(t)}</p>`).join('')}`+more(C,!!i)).join('')}
 const tb=(hd,rw)=>rw.length?`<table><thead><tr>${hd.map(([t,q])=>`<th style="width:${q}">${t}</th>`).join('')}</tr></thead><tbody>${rw.map(r=>`<tr>${r.map(c=>`<td>${esc(c??'–')}</td>`).join('')}</tr>`).join('')}</tbody></table>`:'',tdeg=(v,d,bk)=>{const s=Math.abs(v).toFixed(d);return +s==0?'0°':`${s}° ${(v<0)!=bk?'N':'S'}`};
 const more=(C,bk)=>tb([['Orientation group','25%'],['n','11%'],['Mean','15%'],['Declination','22%'],[bk?'Sunset dates':'Sunrise dates','27%']],(C.clusters||[]).map(c=>[c.label,nf(c.n),tdeg(c.mean_turn,1,bk),c.declination==null?null:(+c.declination).toFixed(1).replace('-','−')+'°',(c.sunset_dates||c.sunrise_dates||[]).join(', ')||null]))+tb([['Hypothesis','50%'],['Statistic','50%']],(C.tests||[]).map(t=>[t.hypothesis,t.statistic]));
 const evn=l=>{const s=l.replace(/^Moon(rise|set), (major|minor) standstill, (north|south)/,'Moon, $2 $3').replace(/^Sun(rise|set), /,'').replace('days of zenith sun','zenith sun');return s[0].toUpperCase()+s.slice(1)};
 function hor(C,bk){const deg=(v,d=0)=>{const s=Math.abs(v).toFixed(d);return +s==0?'0°':`${s}° ${(v<0)!=bk?'N':'S'}`};
   let h=C.histogram;if(!h?.length){h=[];for(let a=-40;a<30;a+=2)h.push({turn_from:a,turn_to:a+2,n:B.filter(b=>b.a!=null&&b.a>=a&&b.a<a+2).length})}
-  const eva=(C.events||[]).filter(e=>isFinite(e.azimuth_turn)).sort((a,b)=>a.azimuth_turn-b.azimuth_turn),ev=eva.filter(e=>e.kind!='star'),sr=eva.filter(e=>e.kind=='star');
+  const eva=(C.events||[]).filter(e=>isFinite(e.azimuth_turn)).sort((a,b)=>a.azimuth_turn-b.azimuth_turn),ev=eva.filter(e=>e.kind!='star'),sr=[];
   const w=$('cel').clientWidth,all=[-34,34,...h.filter(b=>b.n&&Math.abs(b.turn_from)<40).flatMap(b=>[b.turn_from,b.turn_to]),...ev.map(e=>e.azimuth_turn)],a0=Math.floor(Math.min(...all)-1),a1=Math.ceil(Math.max(...all)+1),X=v=>(v-a0)/(a1-a0)*w,mx=Math.max(...h.map(b=>b.n));
   const cs=document.createElement('canvas').getContext('2d');cs.font='13px Inter,Arial';const lab=ev.map(e=>({e,n:evn(e.label),x:X(e.azimuth_turn)})),nr=place(lab,w,cs);for(const l of lab){l.i=l.q;l.fl=l.f}
   const top=nr*17+(sr.length?26:6),bh=170,y=top+bh,st=w<500?10:5;let o='';
@@ -518,12 +414,10 @@ function hor(C,bk){const deg=(v,d=0)=>{const s=Math.abs(v).toFixed(d);return +s=
   for(const{e,x,i,fl}of lab){const d=e.kind=='sun'?'':'5 3';o+=`<path d="M${x} ${i*17+4}V${y}" stroke="var(--ink)" stroke-width=".9" stroke-dasharray="${d}"><title>${esc(e.note||e.label)}</title></path><text x="${x+(fl?-5:5)}" y="${i*17+14}" text-anchor="${fl?'end':'start'}">${esc(evn(e.label))}</text>`}
   o+=`<path d="M0 ${y}H${w}" stroke="var(--ink)"/>`;for(let a=Math.ceil(a0/st)*st;a<=a1;a+=st)o+=`<path d="M${X(a)} ${y}v5" stroke="var(--ink)"/><text class="t" x="${X(a)}" y="${y+19}" text-anchor="middle">${X(a)<18||X(a)>w-18?'':a==0?(bk?'West':'East'):deg(a)}</text>`;
   const HH=y+26;
-  return `<svg height="${HH}" role="img" aria-label="Histogram of building axes along the ${bk?'western horizon with setting':'eastern horizon with rising'} positions of celestial events">${o}</svg><div class="m" style="margin-top:10px;font-size:13px">Bars: buildings per interval. Solid line: sun. Dashed: moon. Circle: ${bk?'setting':'rising'} star.</div>`
-   +(sr.length?`<details class="sl"><summary>${sr.length} stars, ${bk?'turn from west':'turn from east'}</summary><div class="stl">${sr.map(e=>`<div class="ax"><span>${esc(e.label.replace(/, (rising|setting)$/,''))}</span><span>${deg(e.azimuth_turn,1)}</span></div>`).join('')}</div></details>`:'')
-   +tb([['Test','58%'],['Result','30%'],['p','12%']],(C.tests||[]).map(t=>[t.hypothesis,t.reading,t.p]))}
+  return `<svg height="${HH}" role="img" aria-label="Histogram of building axes along the ${bk?'western horizon with setting':'eastern horizon with rising'} positions of celestial events">${o}</svg><div class="m" style="margin-top:10px;font-size:13px">Bars: buildings per interval. Solid line: sun. Dashed: moon.</div>`}
 
 /* data set */
-const COL=[['num','Number in the inventory',b=>b.n],['name','Name, where recorded',b=>b.m],['plan_type','Plan type, 13 classes, assigned by rule',b=>T[b.t]],['entrance','Main entrance side: E, N, W, S',b=>b.e],['century','Century of construction, inventory estimate',b=>b.c],['size','small, medium, large, very large',b=>b.s?SZ[b.s].toLowerCase():''],['turn','Turn of the axis from due east, degrees, clockwise positive. Negative: north of east',b=>b.a],['turn_source','plan: north arrow of the surveyed plan. satellite: matched outline',b=>b.r=='g'?'plan':b.r=='s'?'satellite':''],['room_a_m','Inner room or solid core, first dimension, m',b=>b.i],['room_b_m','Second dimension, m',b=>b.j],['N_km','Inventory grid, north, km',b=>b.y],['E_km','Inventory grid, east, km',b=>b.x],['front_azimuth','Azimuth of the entrance side, degrees from north. Empty without entrance or orientation',b=>b.e&&b.a!=null?+front(b).toFixed(1):null],['volume','Inventory volume',b=>b.o],['page','Page of the volume’s PDF file',b=>b.g]];
+const COL=[['num','Number in the inventory',b=>b.n],['name','Name, where recorded',b=>b.m],['plan_type','Plan type, 13 classes, assigned by rule',b=>T[b.t]],['entrance','Main entrance side: E, N, W, S',b=>b.e],['century','Century of construction, inventory estimate',b=>b.c],['size','small, medium, large, very large',b=>b.s?SZ[b.s].toLowerCase():''],['turn','Turn of the axis from due east, degrees, clockwise positive. Negative: north of east',b=>b.a],['turn_source','plan: north arrow of the surveyed plan. satellite: matched outline',b=>b.r=='g'?'plan':b.r=='z'?'unclear, arrow without angle':b.r=='s'?'satellite':''],['room_a_m','Inner room or solid core, first dimension, m',b=>b.i],['room_b_m','Second dimension, m',b=>b.j],['N_km','Inventory grid, north, km',b=>b.y],['E_km','Inventory grid, east, km',b=>b.x],['front_azimuth','Azimuth of the entrance side, degrees from north. Empty without entrance or orientation',b=>b.e&&b.a!=null?+front(b).toFixed(1):null],['plan_w_m','Traced plan, extent along the page axis, m',b=>b.w],['plan_h_m','Traced plan, extent across the page axis, m',b=>b.h2],['plan','Plan status: checked, traced, partial. Empty: no traced plan',b=>b.ps2],['volume','Inventory volume',b=>b.o],['page','Page of the volume’s PDF file',b=>b.g]];
 const csv=V=>[COL.map(c=>c[0]).join(','),...V.map(b=>COL.map(c=>{const v=c[2](b);return v==null?'':/[",\n]/.test(v)?`"${String(v).replace(/"/g,'""')}"`:v}).join(','))].join('\n')+'\n';
 const jsn=V=>JSON.stringify({title:'Bagan monuments: plan type, entrance, orientation',source:'P. Pichard, Inventory of Monuments at Pagan, 8 vols, UNESCO and EFEO, 1992-2001; building outlines (c) OpenStreetMap contributors, ODbL',columns:Object.fromEntries(COL.map(c=>[c[0],c[1]])),rows:V.map(b=>Object.fromEntries(COL.map(c=>[c[0],c[2](b)===''?null:c[2](b)??null])))},null,1);
 let DL=null;function dlb(){const V=B.filter(b=>pass(b)),R=V.length?V:B,A=[['CSV',csv,'csv'],['JSON',jsn,'json']],copy=async(f,t)=>{try{await navigator.clipboard.writeText(f(R));$('dm').textContent=`${nf(R.length)} rows copied as ${t}.`}catch(e){$('dm').textContent='Copy was refused by the browser.'}};
@@ -534,23 +428,23 @@ async function plans(){PD=true;$('nps').textContent='One symbol per building';pl
 async function start(st){
   const J=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()});
   try{const a=await J('buildings.json');
-    B=a.map(r=>({n:r[0],t:r[1],x:r[2],y:r[3],e:r[4]||'',c:r[5],s:r[6]||0,a:r[7],r:r[8],i:r[9],j:r[10],o:r[11],g:r[12],m:r[13]||'',d:(r[0]*7919%997)/997}))
+    B=a.map(r=>({n:r[0],t:r[1],x:r[2],y:r[3],e:r[4]||'',c:r[5],s:r[6]||0,a:r[7],r:r[8],i:r[9],j:r[10],o:r[11],w:r[14],h2:r[15],ps2:r[16],g:r[12],m:r[13]||'',d:(r[0]*7919%997)/997}))
   }catch(e){$('cnt').textContent='Data not loaded. Reload the page.';return}
   const q=B.filter(has),xs=q.map(b=>b.x),ys=q.map(b=>b.y);EX=[Math.min(...xs)-.35,Math.max(...xs)+.35,Math.min(...ys)-.3,Math.max(...ys)+.3];
   const km={};for(const b of q)if(b.a!=null)(km[Math.floor(b.y)+'_'+Math.floor(b.x)]??=[]).push(b.a);
   const top=Object.entries(km).filter(e=>e[1].length>14).sort((a,b)=>b[1].length-a[1].length).slice(0,16).sort((a,b)=>mean(a[1])-mean(b[1])).map(e=>e[0]);
   LAY[6][2]=[...top.map(k=>'N '+k.replace('_',' E ')),'Other squares'];for(const b of B){const i=has(b)?top.indexOf(Math.floor(b.y)+'_'+Math.floor(b.x)):-1;b.k=i<0?top.length:i}
   $('order').innerHTML=LAY.map(l=>`<button>${l[0]}</button>`).join('')+'<button class="sc" title="Draw all plans at one scale">One scale</button>';[...$('order').children].forEach((b,i)=>b.onclick=()=>{if(i<LAY.length)lay(i);else{ONE=!ONE;lay(L)}});
-  theme();if(st?.S){Object.assign(SUN,st.S)}yearTab();ctl();if(st?.F)for(const k in F)F[k]=new Set(st.F[k]);L=st?.L||0;ONE=st?.ONE??true;change();stats();plans();
-  J('celestial.json').then(c=>{CE=c;celest();ctl();horizon()}).catch(()=>{});
+  theme();if(st?.F)for(const k in F)F[k]=new Set(st.F[k]);L=st?.L||0;ONE=st?.ONE??true;change();stats();plans();
+  J('celestial.json').then(c=>{CE=c;celest()}).catch(()=>{});
   if(!window.claude?.use)DL={save:async({filename,data})=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/plain;charset=utf-8'}));a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}},dlb();
   if(window.claude?.use)for(const l of document.querySelectorAll('#dn a[download]'))l.onclick=async e=>{e.preventDefault();const f=l.getAttribute('href').split('/').pop();try{const r=await fetch(l.getAttribute('href'));if(!r.ok)throw 0;await DL.save({filename:f,data:await r.text()})}catch(x){if(!DL)l.title='Download not available here. Use the repository.'}};
   window.claude?.use?.('downloads').then(d=>{if(d){DL=d;dlb()}}).catch(()=>{});
-  document.fonts?.ready.then(()=>{BK='';if(!TR)draw(1);celest();horizon()});
-  let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!=w){w=innerWidth;go();celest();horizon()}});
+  document.fonts?.ready.then(()=>{BK='';if(!TR)draw(1);celest()});
+  let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!=w){w=innerWidth;go();celest()}});
   const th=()=>{theme();if(!TR)draw(1)};new MutationObserver(th).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',th);
   addEventListener('claude:export',e=>e.detail.setRows('#tb table',B.filter(b=>pass(b)).map(b=>Object.fromEntries(COL.map(c=>[c[0],String(c[2](b)??'')])))))}
-const hot=window.claude?.hot;hot?.snapshot?.(()=>({L,ONE,S:{on:SUN.on,day:SUN.day,year:SUN.year,mode:SUN.mode,tol:SUN.tol},F:Object.fromEntries(Object.entries(F).map(([k,s])=>[k,[...s]]))}));
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({L,ONE,F:Object.fromEntries(Object.entries(F).map(([k,s])=>[k,[...s]]))}));
 hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script>

@@ -42,7 +42,6 @@ def load():
     d = pd.read_csv(f).rename(columns={"turn_from_east": "turn", "source": "turn_source", "N_km": "N", "E_km": "E"})
     for c in ("num", "plan_type", "entrance", "size", "century", "N", "E", "lon", "lat", "turn"):
         if c not in d: d[c] = np.nan
-    if "arrow" in d and not os.environ.get("KEEP_UNLABELLED"): d = d[d.arrow.fillna("") != "no figure"].copy()   # vertical arrows without a figure: see README
     if "type" not in d: d["type"] = np.nan
     t = (d["type"].fillna("") + " " + d.plan_type.fillna("")).str.lower()
     d["kind"] = np.select([t.str.contains("monast"), t.str.contains("stupa"), t.str.contains("temple|shrine")],
