@@ -1,6 +1,6 @@
 # Bagan monuments: plan type, entrance, orientation
 
-Table of the 2,834 numbered monuments in Pierre Pichard's *Inventory of Monuments at Pagan* (8 vols., UNESCO / EFEO, 1992–2001), with a viewer. The table can be used for any study of the site. A first use, a test of building orientation against celestial events, gave a null result.
+Table of the 2,834 numbered monuments in Pierre Pichard's *Inventory of Monuments at Pagan* (8 vols., UNESCO / EFEO, 1992–2001), with 1,916 traced plans and a viewer. The table can be used for any study of the site. A first use, a test of building orientation against celestial events, gave a null result.
 
 Viewer: https://gbrlpzz.github.io/bagan-monuments/
 
@@ -35,6 +35,16 @@ All 2,834 monuments are in the table. 2,817 have coordinates and 1,703 a measure
 
 `data/north_arrows.csv` lists every arrow read, by volume and page.
 
+### Plans
+
+1,916 monuments have a traced plan, of which 398 show only part of the walls.
+
+- `data/bagan_plans.geojson`: one feature per monument, polygons in local metres (x to the right of the page, y down).
+- `plans/svg/`: the same plans, one SVG per monument, 1:200.
+- `plans.json`: the same plans in the form the viewer reads.
+
+Plans are drawn as on the page; to set a plan to true north, rotate it by `turn`. They were traced by program from 1,130-pixel page scans and looked at once in contact sheets; 29 were redrawn and compared with the scan (`plan` = `checked`). Hatched walls are not traced. To download everything, choose Code, then Download ZIP.
+
 ## Results
 
 1. Orientation follows the neighbourhood. Two buildings less than 30 m apart differ by 2.0° (median); at more than 1 km they differ as much as random pairs (8.5°). The 500 m square explains 53% of the variation (11% expected by chance), plan type 2%, century 1%.
@@ -58,7 +68,7 @@ Tests: `data/celestial_tests.csv`. Code: `code/celestial.py` (needs numpy, panda
 
 ## Rights
 
-- Source of the compiled facts: Pichard's inventory, https://unesdoc.unesco.org/ark:/48223/pf0000381685. Its drawings, photographs and text are © UNESCO / EFEO and are not included, except eleven plans traced for the viewer, shown with credit and not covered by the licences below. The type diagrams in the viewer are original.
+- Source of the compiled facts: Pichard's inventory, https://unesdoc.unesco.org/ark:/48223/pf0000381685. Its photographs and text are © UNESCO / EFEO and are not included. The plans (`data/bagan_plans.geojson`, `plans/svg/`, `plans.json`) are tracings of its drawings, © UNESCO / EFEO, shown with credit and not covered by the licences below.
 - `turn_satellite`, and the fit behind `lon` and `lat`, use OpenStreetMap outlines, © OpenStreetMap contributors, ODbL.
 - Terrain: Copernicus GLO-30. Font: Inter, SIL Open Font License.
 
@@ -66,6 +76,6 @@ Tests: `data/celestial_tests.csv`. Code: `code/celestial.py` (needs numpy, panda
 
 The files in `data/` are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (`LICENSE`), except the values derived from OpenStreetMap, which are under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/): `turn_satellite`, `turn` where `turn_source` is `satellite`, and `lon` and `lat`. The inventory grid, `N_km` and `E_km`, is under CC BY 4.0.
 
-The licence covers the compilation, not the drawings, photographs or text of the inventory. The code (`code/` and the viewer, `index.html`) is under the MIT licence (`code/LICENSE`).
+The licence covers the compilation, not the drawings, photographs or text of the inventory, nor the tracings of its drawings. The code (`code/` and the viewer, `index.html`) is under the MIT licence (`code/LICENSE`).
 
 Please cite: Gabriele Pizzi, *Bagan monuments: plan type, entrance, orientation*, 2026, https://github.com/gbrlpzz/bagan-monuments
