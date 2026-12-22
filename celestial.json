@@ -1,0 +1,1373 @@
+{
+ "clusters": [
+  {
+   "label": "Group 1",
+   "n": 1526,
+   "mean_turn": -5.1,
+   "ci": [
+    -6.4,
+    -3.9
+   ],
+   "sd": 8.0,
+   "share": 0.89,
+   "declination": 4.8,
+   "sunrise_dates": [
+    "2 April",
+    "11 September"
+   ],
+   "events_within": [
+    "Sunrise, Burmese New Year"
+   ]
+  },
+  {
+   "label": "Group 2",
+   "n": 39,
+   "mean_turn": -3.4,
+   "ci": [
+    -7.0,
+    -0.3
+   ],
+   "sd": 15.4,
+   "share": 0.11,
+   "declination": 3.2,
+   "sunrise_dates": [
+    "29 March",
+    "15 September"
+   ],
+   "events_within": [
+    "Zeta Piscium (Revati), rising"
+   ]
+  }
+ ],
+ "histogram": [
+  {
+   "turn_from": -40,
+   "turn_to": -39,
+   "n": 1
+  },
+  {
+   "turn_from": -39,
+   "turn_to": -38,
+   "n": 0
+  },
+  {
+   "turn_from": -38,
+   "turn_to": -37,
+   "n": 0
+  },
+  {
+   "turn_from": -37,
+   "turn_to": -36,
+   "n": 0
+  },
+  {
+   "turn_from": -36,
+   "turn_to": -35,
+   "n": 0
+  },
+  {
+   "turn_from": -35,
+   "turn_to": -34,
+   "n": 0
+  },
+  {
+   "turn_from": -34,
+   "turn_to": -33,
+   "n": 1
+  },
+  {
+   "turn_from": -33,
+   "turn_to": -32,
+   "n": 2
+  },
+  {
+   "turn_from": -32,
+   "turn_to": -31,
+   "n": 2
+  },
+  {
+   "turn_from": -31,
+   "turn_to": -30,
+   "n": 0
+  },
+  {
+   "turn_from": -30,
+   "turn_to": -29,
+   "n": 1
+  },
+  {
+   "turn_from": -29,
+   "turn_to": -28,
+   "n": 0
+  },
+  {
+   "turn_from": -28,
+   "turn_to": -27,
+   "n": 2
+  },
+  {
+   "turn_from": -27,
+   "turn_to": -26,
+   "n": 2
+  },
+  {
+   "turn_from": -26,
+   "turn_to": -25,
+   "n": 3
+  },
+  {
+   "turn_from": -25,
+   "turn_to": -24,
+   "n": 5
+  },
+  {
+   "turn_from": -24,
+   "turn_to": -23,
+   "n": 6
+  },
+  {
+   "turn_from": -23,
+   "turn_to": -22,
+   "n": 9
+  },
+  {
+   "turn_from": -22,
+   "turn_to": -21,
+   "n": 7
+  },
+  {
+   "turn_from": -21,
+   "turn_to": -20,
+   "n": 13
+  },
+  {
+   "turn_from": -20,
+   "turn_to": -19,
+   "n": 21
+  },
+  {
+   "turn_from": -19,
+   "turn_to": -18,
+   "n": 17
+  },
+  {
+   "turn_from": -18,
+   "turn_to": -17,
+   "n": 24
+  },
+  {
+   "turn_from": -17,
+   "turn_to": -16,
+   "n": 26
+  },
+  {
+   "turn_from": -16,
+   "turn_to": -15,
+   "n": 18
+  },
+  {
+   "turn_from": -15,
+   "turn_to": -14,
+   "n": 53
+  },
+  {
+   "turn_from": -14,
+   "turn_to": -13,
+   "n": 43
+  },
+  {
+   "turn_from": -13,
+   "turn_to": -12,
+   "n": 42
+  },
+  {
+   "turn_from": -12,
+   "turn_to": -11,
+   "n": 53
+  },
+  {
+   "turn_from": -11,
+   "turn_to": -10,
+   "n": 80
+  },
+  {
+   "turn_from": -10,
+   "turn_to": -9,
+   "n": 61
+  },
+  {
+   "turn_from": -9,
+   "turn_to": -8,
+   "n": 75
+  },
+  {
+   "turn_from": -8,
+   "turn_to": -7,
+   "n": 83
+  },
+  {
+   "turn_from": -7,
+   "turn_to": -6,
+   "n": 56
+  },
+  {
+   "turn_from": -6,
+   "turn_to": -5,
+   "n": 30
+  },
+  {
+   "turn_from": -5,
+   "turn_to": -4,
+   "n": 97
+  },
+  {
+   "turn_from": -4,
+   "turn_to": -3,
+   "n": 71
+  },
+  {
+   "turn_from": -3,
+   "turn_to": -2,
+   "n": 63
+  },
+  {
+   "turn_from": -2,
+   "turn_to": -1,
+   "n": 97
+  },
+  {
+   "turn_from": -1,
+   "turn_to": 0,
+   "n": 62
+  },
+  {
+   "turn_from": 0,
+   "turn_to": 1,
+   "n": 4
+  },
+  {
+   "turn_from": 1,
+   "turn_to": 2,
+   "n": 39
+  },
+  {
+   "turn_from": 2,
+   "turn_to": 3,
+   "n": 65
+  },
+  {
+   "turn_from": 3,
+   "turn_to": 4,
+   "n": 41
+  },
+  {
+   "turn_from": 4,
+   "turn_to": 5,
+   "n": 60
+  },
+  {
+   "turn_from": 5,
+   "turn_to": 6,
+   "n": 50
+  },
+  {
+   "turn_from": 6,
+   "turn_to": 7,
+   "n": 26
+  },
+  {
+   "turn_from": 7,
+   "turn_to": 8,
+   "n": 21
+  },
+  {
+   "turn_from": 8,
+   "turn_to": 9,
+   "n": 32
+  },
+  {
+   "turn_from": 9,
+   "turn_to": 10,
+   "n": 11
+  },
+  {
+   "turn_from": 10,
+   "turn_to": 11,
+   "n": 26
+  },
+  {
+   "turn_from": 11,
+   "turn_to": 12,
+   "n": 6
+  },
+  {
+   "turn_from": 12,
+   "turn_to": 13,
+   "n": 11
+  },
+  {
+   "turn_from": 13,
+   "turn_to": 14,
+   "n": 4
+  },
+  {
+   "turn_from": 14,
+   "turn_to": 15,
+   "n": 8
+  },
+  {
+   "turn_from": 15,
+   "turn_to": 16,
+   "n": 4
+  },
+  {
+   "turn_from": 16,
+   "turn_to": 17,
+   "n": 0
+  },
+  {
+   "turn_from": 17,
+   "turn_to": 18,
+   "n": 3
+  },
+  {
+   "turn_from": 18,
+   "turn_to": 19,
+   "n": 7
+  },
+  {
+   "turn_from": 19,
+   "turn_to": 20,
+   "n": 0
+  },
+  {
+   "turn_from": 20,
+   "turn_to": 21,
+   "n": 6
+  },
+  {
+   "turn_from": 21,
+   "turn_to": 22,
+   "n": 2
+  },
+  {
+   "turn_from": 22,
+   "turn_to": 23,
+   "n": 2
+  },
+  {
+   "turn_from": 23,
+   "turn_to": 24,
+   "n": 1
+  },
+  {
+   "turn_from": 24,
+   "turn_to": 25,
+   "n": 0
+  },
+  {
+   "turn_from": 25,
+   "turn_to": 26,
+   "n": 1
+  },
+  {
+   "turn_from": 26,
+   "turn_to": 27,
+   "n": 0
+  },
+  {
+   "turn_from": 27,
+   "turn_to": 28,
+   "n": 2
+  },
+  {
+   "turn_from": 28,
+   "turn_to": 29,
+   "n": 0
+  },
+  {
+   "turn_from": 29,
+   "turn_to": 30,
+   "n": 1
+  }
+ ],
+ "events": [
+  {
+   "label": "Sunrise, June solstice",
+   "azimuth_turn": -25.3,
+   "kind": "sun",
+   "note": ""
+  },
+  {
+   "label": "Sunrise, December solstice",
+   "azimuth_turn": 25.4,
+   "kind": "sun",
+   "note": ""
+  },
+  {
+   "label": "Sunrise, equinoxes",
+   "azimuth_turn": 0.0,
+   "kind": "sun",
+   "note": ""
+  },
+  {
+   "label": "Sunrise, days of zenith sun",
+   "azimuth_turn": -22.7,
+   "kind": "sun",
+   "note": "sun overhead at noon, two days a year"
+  },
+  {
+   "label": "Sunrise, Burmese New Year",
+   "azimuth_turn": -5.4,
+   "kind": "sun",
+   "note": "drifts from 4.6 deg in 1050 to 6.3 deg in 1300, both north of east"
+  },
+  {
+   "label": "Moonrise, major standstill, north",
+   "azimuth_turn": -30.5,
+   "kind": "moon",
+   "note": "every 18.6 years"
+  },
+  {
+   "label": "Moonrise, minor standstill, north",
+   "azimuth_turn": -19.4,
+   "kind": "moon",
+   "note": "every 18.6 years"
+  },
+  {
+   "label": "Moonrise, minor standstill, south",
+   "azimuth_turn": 20.2,
+   "kind": "moon",
+   "note": "every 18.6 years"
+  },
+  {
+   "label": "Moonrise, major standstill, south",
+   "azimuth_turn": 31.5,
+   "kind": "moon",
+   "note": "every 18.6 years"
+  },
+  {
+   "label": "Alcyone (Krittika), rising",
+   "azimuth_turn": -22.8,
+   "kind": "star",
+   "note": "moves 1.1 deg over 1050-1300"
+  },
+  {
+   "label": "Aldebaran (Rohini), rising",
+   "azimuth_turn": -15.5,
+   "kind": "star",
+   "note": "moves 0.8 deg over 1050-1300"
+  },
+  {
+   "label": "Betelgeuse (Ardra), rising",
+   "azimuth_turn": -7.3,
+   "kind": "star",
+   "note": "moves 0.3 deg over 1050-1300"
+  },
+  {
+   "label": "Pollux (Punarvasu), rising",
+   "azimuth_turn": -32.0,
+   "kind": "star",
+   "note": "moves 0.4 deg over 1050-1300"
+  },
+  {
+   "label": "Delta Cancri (Pushya), rising",
+   "azimuth_turn": -22.4,
+   "kind": "star",
+   "note": "moves 0.8 deg over 1050-1300"
+  },
+  {
+   "label": "Regulus (Magha), rising",
+   "azimuth_turn": -16.9,
+   "kind": "star",
+   "note": "moves 1.2 deg over 1050-1300"
+  },
+  {
+   "label": "Delta Leonis (Purva Phalguni), rising",
+   "azimuth_turn": -26.8,
+   "kind": "star",
+   "note": "moves 1.4 deg over 1050-1300"
+  },
+  {
+   "label": "Denebola (Uttara Phalguni), rising",
+   "azimuth_turn": -20.6,
+   "kind": "star",
+   "note": "moves 1.5 deg over 1050-1300"
+  },
+  {
+   "label": "Delta Corvi (Hasta), rising",
+   "azimuth_turn": 12.8,
+   "kind": "star",
+   "note": "moves 1.5 deg over 1050-1300"
+  },
+  {
+   "label": "Spica (Chitra), rising",
+   "azimuth_turn": 7.3,
+   "kind": "star",
+   "note": "moves 1.5 deg over 1050-1300"
+  },
+  {
+   "label": "Arcturus (Svati), rising",
+   "azimuth_turn": -25.4,
+   "kind": "star",
+   "note": "moves 1.5 deg over 1050-1300"
+  },
+  {
+   "label": "Alpha Librae (Visakha), rising",
+   "azimuth_turn": 13.3,
+   "kind": "star",
+   "note": "moves 1.3 deg over 1050-1300"
+  },
+  {
+   "label": "Delta Scorpii (Anuradha), rising",
+   "azimuth_turn": 21.5,
+   "kind": "star",
+   "note": "moves 1.0 deg over 1050-1300"
+  },
+  {
+   "label": "Antares (Jyeshtha), rising",
+   "azimuth_turn": 26.1,
+   "kind": "star",
+   "note": "moves 0.9 deg over 1050-1300"
+  },
+  {
+   "label": "Lambda Scorpii (Mula), rising",
+   "azimuth_turn": 39.1,
+   "kind": "star",
+   "note": "moves 0.5 deg over 1050-1300"
+  },
+  {
+   "label": "Delta Sagittarii (Purva Ashadha), rising",
+   "azimuth_turn": 32.2,
+   "kind": "star",
+   "note": "moves 0.2 deg over 1050-1300"
+  },
+  {
+   "label": "Sigma Sagittarii (Uttara Ashadha), rising",
+   "azimuth_turn": 29.0,
+   "kind": "star",
+   "note": "moves 0.0 deg over 1050-1300"
+  },
+  {
+   "label": "Altair (Shravana), rising",
+   "azimuth_turn": -7.5,
+   "kind": "star",
+   "note": "moves 0.5 deg over 1050-1300"
+  },
+  {
+   "label": "Beta Delphini (Dhanishtha), rising",
+   "azimuth_turn": -12.8,
+   "kind": "star",
+   "note": "moves 0.7 deg over 1050-1300"
+  },
+  {
+   "label": "Lambda Aquarii (Shatabhisha), rising",
+   "azimuth_turn": 12.8,
+   "kind": "star",
+   "note": "moves 1.3 deg over 1050-1300"
+  },
+  {
+   "label": "Markab (Purva Bhadrapada), rising",
+   "azimuth_turn": -11.6,
+   "kind": "star",
+   "note": "moves 1.4 deg over 1050-1300"
+  },
+  {
+   "label": "Algenib (Uttara Bhadrapada), rising",
+   "azimuth_turn": -11.3,
+   "kind": "star",
+   "note": "moves 1.5 deg over 1050-1300"
+  },
+  {
+   "label": "Zeta Piscium (Revati), rising",
+   "azimuth_turn": -3.3,
+   "kind": "star",
+   "note": "moves 1.5 deg over 1050-1300"
+  },
+  {
+   "label": "Beta Arietis (Ashvini), rising",
+   "azimuth_turn": -17.8,
+   "kind": "star",
+   "note": "moves 1.4 deg over 1050-1300"
+  },
+  {
+   "label": "41 Arietis (Bharani), rising",
+   "azimuth_turn": -25.4,
+   "kind": "star",
+   "note": "moves 1.3 deg over 1050-1300"
+  },
+  {
+   "label": "Sirius, rising",
+   "azimuth_turn": 17.1,
+   "kind": "star",
+   "note": "moves 0.2 deg over 1050-1300"
+  },
+  {
+   "label": "Canopus, rising",
+   "azimuth_turn": 58.3,
+   "kind": "star",
+   "note": "moves 0.0 deg over 1050-1300"
+  },
+  {
+   "label": "Rigel, rising",
+   "azimuth_turn": 10.2,
+   "kind": "star",
+   "note": "moves 0.5 deg over 1050-1300"
+  },
+  {
+   "label": "Procyon, rising",
+   "azimuth_turn": -7.5,
+   "kind": "star",
+   "note": "moves 0.4 deg over 1050-1300"
+  },
+  {
+   "label": "Vega, rising",
+   "azimuth_turn": -41.6,
+   "kind": "star",
+   "note": "moves 0.1 deg over 1050-1300"
+  },
+  {
+   "label": "Capella, rising",
+   "azimuth_turn": -48.8,
+   "kind": "star",
+   "note": "moves 0.7 deg over 1050-1300"
+  },
+  {
+   "label": "Orion's belt (Epsilon), rising",
+   "azimuth_turn": 2.3,
+   "kind": "star",
+   "note": "moves 0.4 deg over 1050-1300"
+  }
+ ],
+ "tests": [
+  {
+   "hypothesis": "Any event attracts east-entrance temples beyond a smooth local layout",
+   "statistic": "largest excess: Delta Sagittarii (Purva Ashadha), rising, 1 observed, 0.2 expected",
+   "p": 0.976,
+   "reading": "not supported"
+  },
+  {
+   "hypothesis": "Any event attracts east-entrance temples beyond cardinal east plus local layout",
+   "statistic": "largest excess: Aldebaran (Rohini), rising, 35 observed, 11.8 expected",
+   "p": 0.03,
+   "reading": "excess present, but it follows from the general turn to the north"
+  },
+  {
+   "hypothesis": "New Year sunrise attracts east-entrance temples (smooth layout null)",
+   "statistic": "59 observed, 50.2 expected within 1.5°",
+   "p": 0.995,
+   "reading": "not supported"
+  },
+  {
+   "hypothesis": "Any event attracts temples, north or west entrance beyond a smooth local layout",
+   "statistic": "largest excess: Algenib (Uttara Bhadrapada), rising, 38 observed, 27.2 expected",
+   "p": 0.834,
+   "reading": "not supported"
+  },
+  {
+   "hypothesis": "Any event attracts monasteries beyond a smooth local layout",
+   "statistic": "largest excess: Vega, rising, 2 observed, 0.1 expected",
+   "p": 0.142,
+   "reading": "not supported"
+  },
+  {
+   "hypothesis": "Any event attracts stupas beyond a smooth local layout",
+   "statistic": "largest excess: Algenib (Uttara Bhadrapada), rising, 57 observed, 40.9 expected",
+   "p": 0.795,
+   "reading": "not supported"
+  },
+  {
+   "hypothesis": "Turn follows the drift of New Year sunrise by century, all dated buildings",
+   "statistic": "+0.6° per century within squares (-0.8 to +1.7), New Year -0.7°",
+   "p": 0.064,
+   "reading": "cannot be separated from New Year or from no drift"
+  },
+  {
+   "hypothesis": "Turn follows the drift of New Year sunrise by century, east-entrance temples",
+   "statistic": "+0.0° per century within squares (-3.6 to +3.0), New Year -0.7°",
+   "p": 0.658,
+   "reading": "cannot be separated from New Year or from no drift"
+  },
+  {
+   "hypothesis": "Shwegugyi (1589) faces sunrise on its start day, 17 May 1131",
+   "statistic": "axis 6.5° north of east, sunrise 22.0° north of east",
+   "p": null,
+   "reading": "rejected for this building"
+  }
+ ],
+ "text": [
+  "1689 axes were converted to declination with the terrain horizon (Copernicus 30 m) and refraction. The median horizon altitude is 0.5°.",
+  "East-entrance temples (n = 359) turn on average 5.3° north of east, 95% range 6.9° north of east to 3.6° north of east.",
+  "Events inside that range: sunrise at Burmese New Year. 41 events were tested; a random direction between 35° north and 20° south lies within 1.5° of 1.7 of them on average, and 88% of directions match at least one.",
+  "A mixture model separates the buildings into 2 overlapping groups; the means of the 500 m squares support 1.",
+  "No event shows a concentration of east-entrance temples beyond the local layout (largest-excess p = 0.98).",
+  "New Year sunrise lay 4.6° north of east in 1050 and 6.3° north of east in 1300. It moves 0.7° to the north per century; dated buildings change by +0.6° per century within neighbourhoods (positive = towards the south), 95% range -0.8 to +1.7.",
+  "Solstice and zenith-day sunrises and the lunar standstills lie more than 15° from east and are not the direction of most buildings.",
+  "Full-moon festivals were not tested: their date moves over 29 days, so no single rising point exists. Compass bearings were not tested."
+ ],
+ "back": {
+  "histogram": [
+   {
+    "turn_from": -40,
+    "turn_to": -39,
+    "n": 1
+   },
+   {
+    "turn_from": -39,
+    "turn_to": -38,
+    "n": 0
+   },
+   {
+    "turn_from": -38,
+    "turn_to": -37,
+    "n": 0
+   },
+   {
+    "turn_from": -37,
+    "turn_to": -36,
+    "n": 0
+   },
+   {
+    "turn_from": -36,
+    "turn_to": -35,
+    "n": 0
+   },
+   {
+    "turn_from": -35,
+    "turn_to": -34,
+    "n": 0
+   },
+   {
+    "turn_from": -34,
+    "turn_to": -33,
+    "n": 0
+   },
+   {
+    "turn_from": -33,
+    "turn_to": -32,
+    "n": 1
+   },
+   {
+    "turn_from": -32,
+    "turn_to": -31,
+    "n": 1
+   },
+   {
+    "turn_from": -31,
+    "turn_to": -30,
+    "n": 0
+   },
+   {
+    "turn_from": -30,
+    "turn_to": -29,
+    "n": 0
+   },
+   {
+    "turn_from": -29,
+    "turn_to": -28,
+    "n": 0
+   },
+   {
+    "turn_from": -28,
+    "turn_to": -27,
+    "n": 0
+   },
+   {
+    "turn_from": -27,
+    "turn_to": -26,
+    "n": 0
+   },
+   {
+    "turn_from": -26,
+    "turn_to": -25,
+    "n": 1
+   },
+   {
+    "turn_from": -25,
+    "turn_to": -24,
+    "n": 2
+   },
+   {
+    "turn_from": -24,
+    "turn_to": -23,
+    "n": 2
+   },
+   {
+    "turn_from": -23,
+    "turn_to": -22,
+    "n": 2
+   },
+   {
+    "turn_from": -22,
+    "turn_to": -21,
+    "n": 1
+   },
+   {
+    "turn_from": -21,
+    "turn_to": -20,
+    "n": 6
+   },
+   {
+    "turn_from": -20,
+    "turn_to": -19,
+    "n": 6
+   },
+   {
+    "turn_from": -19,
+    "turn_to": -18,
+    "n": 6
+   },
+   {
+    "turn_from": -18,
+    "turn_to": -17,
+    "n": 2
+   },
+   {
+    "turn_from": -17,
+    "turn_to": -16,
+    "n": 10
+   },
+   {
+    "turn_from": -16,
+    "turn_to": -15,
+    "n": 9
+   },
+   {
+    "turn_from": -15,
+    "turn_to": -14,
+    "n": 14
+   },
+   {
+    "turn_from": -14,
+    "turn_to": -13,
+    "n": 7
+   },
+   {
+    "turn_from": -13,
+    "turn_to": -12,
+    "n": 10
+   },
+   {
+    "turn_from": -12,
+    "turn_to": -11,
+    "n": 11
+   },
+   {
+    "turn_from": -11,
+    "turn_to": -10,
+    "n": 14
+   },
+   {
+    "turn_from": -10,
+    "turn_to": -9,
+    "n": 11
+   },
+   {
+    "turn_from": -9,
+    "turn_to": -8,
+    "n": 20
+   },
+   {
+    "turn_from": -8,
+    "turn_to": -7,
+    "n": 16
+   },
+   {
+    "turn_from": -7,
+    "turn_to": -6,
+    "n": 14
+   },
+   {
+    "turn_from": -6,
+    "turn_to": -5,
+    "n": 11
+   },
+   {
+    "turn_from": -5,
+    "turn_to": -4,
+    "n": 17
+   },
+   {
+    "turn_from": -4,
+    "turn_to": -3,
+    "n": 20
+   },
+   {
+    "turn_from": -3,
+    "turn_to": -2,
+    "n": 12
+   },
+   {
+    "turn_from": -2,
+    "turn_to": -1,
+    "n": 27
+   },
+   {
+    "turn_from": -1,
+    "turn_to": 0,
+    "n": 17
+   },
+   {
+    "turn_from": 0,
+    "turn_to": 1,
+    "n": 3
+   },
+   {
+    "turn_from": 1,
+    "turn_to": 2,
+    "n": 7
+   },
+   {
+    "turn_from": 2,
+    "turn_to": 3,
+    "n": 11
+   },
+   {
+    "turn_from": 3,
+    "turn_to": 4,
+    "n": 4
+   },
+   {
+    "turn_from": 4,
+    "turn_to": 5,
+    "n": 10
+   },
+   {
+    "turn_from": 5,
+    "turn_to": 6,
+    "n": 8
+   },
+   {
+    "turn_from": 6,
+    "turn_to": 7,
+    "n": 2
+   },
+   {
+    "turn_from": 7,
+    "turn_to": 8,
+    "n": 8
+   },
+   {
+    "turn_from": 8,
+    "turn_to": 9,
+    "n": 10
+   },
+   {
+    "turn_from": 9,
+    "turn_to": 10,
+    "n": 3
+   },
+   {
+    "turn_from": 10,
+    "turn_to": 11,
+    "n": 7
+   },
+   {
+    "turn_from": 11,
+    "turn_to": 12,
+    "n": 0
+   },
+   {
+    "turn_from": 12,
+    "turn_to": 13,
+    "n": 4
+   },
+   {
+    "turn_from": 13,
+    "turn_to": 14,
+    "n": 1
+   },
+   {
+    "turn_from": 14,
+    "turn_to": 15,
+    "n": 2
+   },
+   {
+    "turn_from": 15,
+    "turn_to": 16,
+    "n": 0
+   },
+   {
+    "turn_from": 16,
+    "turn_to": 17,
+    "n": 0
+   },
+   {
+    "turn_from": 17,
+    "turn_to": 18,
+    "n": 2
+   },
+   {
+    "turn_from": 18,
+    "turn_to": 19,
+    "n": 2
+   },
+   {
+    "turn_from": 19,
+    "turn_to": 20,
+    "n": 0
+   },
+   {
+    "turn_from": 20,
+    "turn_to": 21,
+    "n": 1
+   },
+   {
+    "turn_from": 21,
+    "turn_to": 22,
+    "n": 0
+   },
+   {
+    "turn_from": 22,
+    "turn_to": 23,
+    "n": 0
+   },
+   {
+    "turn_from": 23,
+    "turn_to": 24,
+    "n": 1
+   },
+   {
+    "turn_from": 24,
+    "turn_to": 25,
+    "n": 0
+   },
+   {
+    "turn_from": 25,
+    "turn_to": 26,
+    "n": 1
+   },
+   {
+    "turn_from": 26,
+    "turn_to": 27,
+    "n": 0
+   },
+   {
+    "turn_from": 27,
+    "turn_to": 28,
+    "n": 0
+   },
+   {
+    "turn_from": 28,
+    "turn_to": 29,
+    "n": 0
+   },
+   {
+    "turn_from": 29,
+    "turn_to": 30,
+    "n": 0
+   }
+  ],
+  "events": [
+   {
+    "label": "Sunset, June solstice",
+    "azimuth_turn": 25.1,
+    "kind": "sun",
+    "note": "axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Sunset, December solstice",
+    "azimuth_turn": -25.6,
+    "kind": "sun",
+    "note": "axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Sunset, equinoxes",
+    "azimuth_turn": -0.2,
+    "kind": "sun",
+    "note": "axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Sunset, days of zenith sun",
+    "azimuth_turn": 22.5,
+    "kind": "sun",
+    "note": "sun overhead at noon, two days a year; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Sunset, Burmese New Year",
+    "azimuth_turn": 5.3,
+    "kind": "sun",
+    "note": "axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Moonset, major standstill, north",
+    "azimuth_turn": 30.3,
+    "kind": "moon",
+    "note": "every 18.6 years; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Moonset, minor standstill, north",
+    "azimuth_turn": 19.2,
+    "kind": "moon",
+    "note": "every 18.6 years; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Moonset, minor standstill, south",
+    "azimuth_turn": -20.4,
+    "kind": "moon",
+    "note": "every 18.6 years; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Moonset, major standstill, south",
+    "azimuth_turn": -31.7,
+    "kind": "moon",
+    "note": "every 18.6 years; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Alcyone (Krittika), setting",
+    "azimuth_turn": 22.6,
+    "kind": "star",
+    "note": "moves 1.1 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Aldebaran (Rohini), setting",
+    "azimuth_turn": 15.3,
+    "kind": "star",
+    "note": "moves 0.8 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Betelgeuse (Ardra), setting",
+    "azimuth_turn": 7.1,
+    "kind": "star",
+    "note": "moves 0.3 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Pollux (Punarvasu), setting",
+    "azimuth_turn": 31.7,
+    "kind": "star",
+    "note": "moves 0.4 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Delta Cancri (Pushya), setting",
+    "azimuth_turn": 22.2,
+    "kind": "star",
+    "note": "moves 0.8 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Regulus (Magha), setting",
+    "azimuth_turn": 16.7,
+    "kind": "star",
+    "note": "moves 1.2 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Delta Leonis (Purva Phalguni), setting",
+    "azimuth_turn": 26.6,
+    "kind": "star",
+    "note": "moves 1.4 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Denebola (Uttara Phalguni), setting",
+    "azimuth_turn": 20.4,
+    "kind": "star",
+    "note": "moves 1.5 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Delta Corvi (Hasta), setting",
+    "azimuth_turn": -13.0,
+    "kind": "star",
+    "note": "moves 1.5 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Spica (Chitra), setting",
+    "azimuth_turn": -7.5,
+    "kind": "star",
+    "note": "moves 1.5 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Arcturus (Svati), setting",
+    "azimuth_turn": 25.2,
+    "kind": "star",
+    "note": "moves 1.5 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Alpha Librae (Visakha), setting",
+    "azimuth_turn": -13.5,
+    "kind": "star",
+    "note": "moves 1.3 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Delta Scorpii (Anuradha), setting",
+    "azimuth_turn": -21.7,
+    "kind": "star",
+    "note": "moves 1.0 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Antares (Jyeshtha), setting",
+    "azimuth_turn": -26.3,
+    "kind": "star",
+    "note": "moves 0.9 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Lambda Scorpii (Mula), setting",
+    "azimuth_turn": -39.4,
+    "kind": "star",
+    "note": "moves 0.5 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Delta Sagittarii (Purva Ashadha), setting",
+    "azimuth_turn": -32.4,
+    "kind": "star",
+    "note": "moves 0.2 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Sigma Sagittarii (Uttara Ashadha), setting",
+    "azimuth_turn": -29.3,
+    "kind": "star",
+    "note": "moves 0.0 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Altair (Shravana), setting",
+    "azimuth_turn": 7.3,
+    "kind": "star",
+    "note": "moves 0.5 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Beta Delphini (Dhanishtha), setting",
+    "azimuth_turn": 12.6,
+    "kind": "star",
+    "note": "moves 0.7 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Lambda Aquarii (Shatabhisha), setting",
+    "azimuth_turn": -12.9,
+    "kind": "star",
+    "note": "moves 1.3 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Markab (Purva Bhadrapada), setting",
+    "azimuth_turn": 11.4,
+    "kind": "star",
+    "note": "moves 1.4 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Algenib (Uttara Bhadrapada), setting",
+    "azimuth_turn": 11.1,
+    "kind": "star",
+    "note": "moves 1.5 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Zeta Piscium (Revati), setting",
+    "azimuth_turn": 3.1,
+    "kind": "star",
+    "note": "moves 1.5 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Beta Arietis (Ashvini), setting",
+    "azimuth_turn": 17.6,
+    "kind": "star",
+    "note": "moves 1.4 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "41 Arietis (Bharani), setting",
+    "azimuth_turn": 25.2,
+    "kind": "star",
+    "note": "moves 1.3 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Sirius, setting",
+    "azimuth_turn": -17.3,
+    "kind": "star",
+    "note": "moves 0.2 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Canopus, setting",
+    "azimuth_turn": -58.6,
+    "kind": "star",
+    "note": "moves 0.0 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Rigel, setting",
+    "azimuth_turn": -10.4,
+    "kind": "star",
+    "note": "moves 0.5 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Procyon, setting",
+    "azimuth_turn": 7.3,
+    "kind": "star",
+    "note": "moves 0.4 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Vega, setting",
+    "azimuth_turn": 41.3,
+    "kind": "star",
+    "note": "moves 0.1 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Capella, setting",
+    "azimuth_turn": 48.6,
+    "kind": "star",
+    "note": "moves 0.7 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   },
+   {
+    "label": "Orion's belt (Epsilon), setting",
+    "azimuth_turn": -2.5,
+    "kind": "star",
+    "note": "moves 0.4 deg over 1050-1300; axis turn whose west end points at the event; positive is north of west"
+   }
+  ],
+  "tests": [
+   {
+    "hypothesis": "Any event at either end attracts east-entrance temples (n = 359), null: smooth local layout",
+    "statistic": "largest excess: Orion's belt (Epsilon), setting, rear, 63 observed, 47.4 expected",
+    "p": 0.871,
+    "reading": "not supported"
+   },
+   {
+    "hypothesis": "East-entrance temples, front only, null: smooth local layout",
+    "statistic": "largest excess: Delta Sagittarii (Purva Ashadha), rising, 1 observed, 0.2 expected",
+    "p": 0.987,
+    "reading": "not supported"
+   },
+   {
+    "hypothesis": "East-entrance temples, rear only, null: smooth local layout",
+    "statistic": "largest excess: Orion's belt (Epsilon), setting, 63 observed, 47.4 expected",
+    "p": 0.871,
+    "reading": "not supported"
+   },
+   {
+    "hypothesis": "Any event at either end attracts east-entrance temples (n = 359), null: cardinal east plus local layout",
+    "statistic": "largest excess: Aldebaran (Rohini), rising, front, 35 observed, 11.9 expected",
+    "p": 0.029,
+    "reading": "excess present, may follow from the general turn"
+   },
+   {
+    "hypothesis": "Any event at either end attracts west-entrance temples (n = 100), null: smooth local layout",
+    "statistic": "largest excess: Alpha Librae (Visakha), setting, front, 18 observed, 8.3 expected",
+    "p": 0.404,
+    "reading": "not supported"
+   },
+   {
+    "hypothesis": "West-entrance temples, front only, null: smooth local layout",
+    "statistic": "largest excess: Alpha Librae (Visakha), setting, 18 observed, 8.3 expected",
+    "p": 0.404,
+    "reading": "not supported"
+   },
+   {
+    "hypothesis": "West-entrance temples, rear only, null: smooth local layout",
+    "statistic": "largest excess: Algenib (Uttara Bhadrapada), rising, 18 observed, 9.4 expected",
+    "p": 0.617,
+    "reading": "not supported"
+   },
+   {
+    "hypothesis": "Any event at either end attracts west-entrance temples (n = 100), null: cardinal east plus local layout",
+    "statistic": "largest excess: Alpha Librae (Visakha), setting, front, 18 observed, 5.5 expected",
+    "p": 0.069,
+    "reading": "not supported"
+   }
+  ],
+  "text": [
+   "For a viewer in front of an east entrance the axis continues to the western horizon, on average 5.3° south of west (95% range 6.9° south of west to 3.6° south of west), declination -4.7°. The sun sets there on 9 March and 5 October.",
+   "The median western horizon altitude is 1.0°. Setting events inside the range: none.",
+   "If the roof hides the horizon, the sun is on the axis above the building at a higher altitude and on other dates: 10°, 18 March and 27 September; 20°, 27 March and 17 September; 30°, 6 April and 8 September. Building heights are not in the data, so this was not tested.",
+   "West-entrance temples (n = 100) face 4.5° south of west (95% range 7.2° south of west to 1.7° south of west); the rear axis points 4.5° north of east.",
+   "No rising or setting event at either end shows a concentration of east-entrance temples beyond the local layout (p = 0.87, corrected over 82 events).",
+   "The east and west ends belong to one axis and are not independent evidence.",
+   "North-entrance temples (n = 148), front, northern horizon: declination 61° to 69°. The sun and moon never reach it. Listed bright stars in the range: Dubhe, Merak.",
+   "North-entrance temples (n = 148), rear, southern horizon: declination -69° to -61°. The sun and moon never reach it. Listed bright stars in the range: Achernar.",
+   "South-entrance temples (n = 7), front, southern horizon: declination -68° to -58°. The sun and moon never reach it. Listed bright stars in the range: Achernar, Acrux.",
+   "South-entrance temples (n = 7), rear, northern horizon: declination 58° to 68°. The sun and moon never reach it. Listed bright stars in the range: Dubhe, Merak, Alioth, Mizar.",
+   "Light path, 692 plans with a known direction and entrance: the image position sees a horizontal angle of 12° through the entrance (median; range 1° to 120°). In the 526 with an east or west entrance the sun rises or sets inside it on 60 days a year (median; range 0 to 365). The image is assumed to stand 0.5 m from the wall facing the entrance; vestibule doors, screens and later walls are not included."
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+# Bagan monuments: plan type, entrance, orientation
+
+Table of the 2,196 numbered monuments in Pierre Pichard's *Inventory of Monuments at Pagan* (8 vols., UNESCO / EFEO, 1992–2001), with a viewer.
+
+Viewer: https://gbrlpzz.github.io/bagan-monuments/
+
+Working draft, December 2026. The results have not been peer reviewed.
+
+## Data
+
+`data/bagan_monuments.csv`, one row per monument:
+
+| Column | Meaning |
+|---|---|
+| `num`, `name` | Inventory number; name, where recorded |
+| `volume`, `page` | Volume and page of the UNESDOC file |
+| `type` | Type word used in the inventory |
+| `plan_type` | Plan class, assigned by rule from the text |
+| `entrance`, `entrance_from` | Side of the main entrance (E, N, W, S) and the evidence |
+| `size` | Size class used in the inventory |
+| `century`, `dated_by_inscription` | Century as given; most are estimates |
+| `N_km`, `E_km` | Inventory grid, km |
+| `lon`, `lat` | WGS84, fitted to 474 matched outlines, about 10 m |
+| `coord_flag` | `ok`, or `conflict` where two readings differ |
+| `turn` | Building axis, degrees clockwise from due east. Negative is north of east |
+| `turn_source` | `plan` (north arrow of the survey plan) or `satellite` (building outline) |
+| `arrow` | `figure`: printed degrees read by eye; `measured`: arrow angle read by program |
+| `turn_plan`, `turn_satellite` | Both values where available |
+| `room_a_m`, `room_b_m` | Written size of the central room, shrine or core |
+
+2,182 monuments have coordinates and 1,689 a direction. The rest have no readable direction. 385 plans have a vertical arrow without a printed angle; it is unclear whether these were measured, so the arrow is not used.
+
+## Results
+
+1. Orientation follows the neighbourhood. Two buildings less than 30 m apart differ by 2.0° (median); at more than 1 km they differ as much as random pairs (8.5°). The 500 m square explains 54% of the variation (11% expected by chance), plan type 2%, century 1%.
+2. The mean axis lies 5.0° north of east (95% range 3.7 to 6.4).
+3. No celestial event attracts the axes of east-entrance temples (n = 359) beyond the local layout, at the front or the rear (41 events at each end, corrected p = 0.87).
+4. Sunrise at the Burmese New Year lies within the range of the mean. The number of temples facing it does not exceed the local expectation after correction.
+
+![Difference in direction by distance](figures/neighbours.png)
+
+Tests: `data/celestial_tests.csv`. Code: `code/celestial.py` (needs numpy, pandas, matplotlib, pyerfa, rasterio; downloads the Copernicus terrain model).
+
+## Limits
+
+- Pichard, "Note sur l'orientation des monuments en Asie du Sud-Est", *Aséanie* 23, 2009, has not been consulted yet. No claim of novelty is made.
+- The survey does not state whether north is magnetic or true.
+- Types and entrances are parsed from text and contain errors.
+- Many monuments were rebuilt after 1995.
+
+## Rights
+
+- Source of the compiled facts: Pichard's inventory, https://unesdoc.unesco.org/ark:/48223/pf0000381685. Its drawings, photographs and text are © UNESCO / EFEO and are not included. The type diagrams in the viewer are original.
+- `turn_satellite`, and the fit behind `lon` and `lat`, use OpenStreetMap outlines, © OpenStreetMap contributors, ODbL.
+- Terrain: Copernicus GLO-30. Font: Inter, SIL Open Font License.
+- A licence for the compiled table has not been set yet. Please cite: Gabriele Pizzi, *Bagan monuments: plan type, entrance, orientation*, 2026.
